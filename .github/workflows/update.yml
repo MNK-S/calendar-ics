@@ -2,8 +2,16 @@ name: update-feed
 
 on:
   schedule:
-    # 20:00 UTC = 04:00 Beijing = 05:00 JST
-    - cron: "0 20 * * *"
+    # 08:00 & 20:00 UTC = 16:00 & 04:00 Beijing = 17:00 & 05:00 JST
+    - cron: "0 8,20 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "targets.json"
+      - "groups.json"
+      - "timezones.json"
+      - "eventernote_ics.py"
   workflow_dispatch:
 
 permissions:
@@ -26,26 +34,36 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+      - name: Validate configs
+        run: python eventernote_ics.py --validate-only
 
       - name: Generate feed
         run: python eventernote_ics.py
 
       - name: Commit changes
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+
+          for f in feed.ics links_cache.json places_cache.json actors_cache.json; do
+            if [ -e "$f" ]; then
+              git add "$f"
+            fi
+          done
+
           if git diff --staged --quiet; then
             echo "No changes"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore: update feed $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Purge jsDelivr cache
+        if: steps.commit.outputs.changed == 'true'
         run: |
-          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/feed.ics" || true
+          curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/feed.ics" || true
