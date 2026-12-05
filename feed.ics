@@ -19,32 +19,6 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eventernote-499599@eventernote-ics
-DTSTAMP:20261205T045937Z
-DTSTART;TZID=Asia/Tokyo:20261128T155500
-DTEND;TZID=Asia/Tokyo:20261128T230000
-SUMMARY:日テレ系音楽の祭典ベストアーティスト２０２６
-LOCATION:日本テレビ 番町スタジオ
-URL:https://www.eventernote.com/events/499599
-DESCRIPTION:开场 J14:00（B13:00）\n开演 J15:55（B14:55）\n终演 J2
- 3:00（B22:00）\n出演：\n・Ave Mujica\n・櫻井翔、羽鳥慎一、
- バカリズム、市來玲奈、アイナ・ジ・エンド(ex.BiSH)、IL
- LIT、=LOVE、Aぇ! group、KEY TO LIT、King & Prince、桑田佳祐、
- 三代目J SOUL BROTHERS from EXILE TRIBE、JO1、SixTONES、Snow Man、
- スピッツ、timelesz(Sexy Zone)、超特急、Travis Japan、なにわ
- 男子、Number_i、HANA(B-RAVE所属ガールズグループ)、BE:FIRST
- 、Hey! Say! JUMP、松下洸平、Mrs. GREEN APPLE、M!LK、May J.、ゆ
- ず、緑黄色社会、EXILE、Sweet IMP、AKB48、XG、&TEAM、KO1KEYZ
- 、Juice=Juice、Stray Kids、Da-iCE、T.M.Revolution、TREASURE、NEXZ、
- ≠ME、BoA、MAZZEL、ラウール(村上真都ラウール)、MINJU(ILLI
- T)、浦野モモ、ピカチュウ、イーブイ、武田真一、山里
- 亮太(南海キャンディーズ)、後呂有紗\n\n\nhttps://www.ntv.co
- .jp/best-artist/artist/\n\nhttps://jo1.jp/news/detail/6541\n\nhttps://www.
- eventernote.com/events/499599
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:eventernote-485534@eventernote-ics
 DTSTAMP:20261205T045937Z
 DTSTART;TZID=Asia/Tokyo:20261129T140000

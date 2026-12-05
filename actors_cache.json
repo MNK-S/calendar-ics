@@ -277,7 +277,7 @@
       }
     ],
     "name": "Roselia",
-    "updated_at": "2026-12-05T04:59:37Z"
+    "updated_at": "2026-12-05T16:49:47Z"
   },
   "30284": {
     "events": [
@@ -1424,7 +1424,7 @@
       }
     ],
     "name": "林鼓子",
-    "updated_at": "2026-12-05T04:59:37Z"
+    "updated_at": "2026-12-05T16:49:47Z"
   },
   "39397": {
     "events": [
@@ -1776,7 +1776,7 @@
       }
     ],
     "name": "RAISE A SUILEN",
-    "updated_at": "2026-12-05T04:59:37Z"
+    "updated_at": "2026-12-05T16:49:47Z"
   },
   "55045": {
     "events": [
@@ -2236,7 +2236,7 @@
       }
     ],
     "name": "渡瀬結月",
-    "updated_at": "2026-12-05T04:59:37Z"
+    "updated_at": "2026-12-05T16:49:47Z"
   },
   "66346": {
     "events": [
@@ -2577,7 +2577,7 @@
       }
     ],
     "name": "MyGO!!!!!",
-    "updated_at": "2026-12-05T04:59:37Z"
+    "updated_at": "2026-12-05T16:49:47Z"
   },
   "70564": {
     "events": [
@@ -2975,77 +2975,10 @@
         "title": "EVANESCENCE 2026 JAPAN 東京公演 12/1",
         "url": "https://www.eventernote.com/events/485637",
         "venue": "SGC HALL ARIAKE(SGCホール有明)"
-      },
-      {
-        "day": "2026-11-28",
-        "end_time": "23:00",
-        "id": "499599",
-        "open_time": "14:00",
-        "performers": [
-          "櫻井翔",
-          "羽鳥慎一",
-          "バカリズム",
-          "市來玲奈",
-          "アイナ・ジ・エンド(ex.BiSH)",
-          "ILLIT",
-          "=LOVE",
-          "Aぇ! group",
-          "KEY TO LIT",
-          "King & Prince",
-          "桑田佳祐",
-          "三代目J SOUL BROTHERS from EXILE TRIBE",
-          "JO1",
-          "SixTONES",
-          "Snow Man",
-          "スピッツ",
-          "timelesz(Sexy Zone)",
-          "超特急",
-          "Travis Japan",
-          "なにわ男子",
-          "Number_i",
-          "HANA(B-RAVE所属ガールズグループ)",
-          "BE:FIRST",
-          "Hey! Say! JUMP",
-          "松下洸平",
-          "Mrs. GREEN APPLE",
-          "M!LK",
-          "May J.",
-          "ゆず",
-          "緑黄色社会",
-          "EXILE",
-          "Sweet IMP",
-          "Ave Mujica",
-          "AKB48",
-          "XG",
-          "&TEAM",
-          "KO1KEYZ",
-          "Juice=Juice",
-          "Stray Kids",
-          "Da-iCE",
-          "T.M.Revolution",
-          "TREASURE",
-          "NEXZ",
-          "≠ME",
-          "BoA",
-          "MAZZEL",
-          "ラウール(村上真都ラウール)",
-          "MINJU(ILLIT)",
-          "浦野モモ",
-          "ピカチュウ",
-          "イーブイ",
-          "武田真一",
-          "山里亮太(南海キャンディーズ)",
-          "後呂有紗"
-        ],
-        "place_id": "10968",
-        "start_time": "15:55",
-        "title": "日テレ系音楽の祭典ベストアーティスト２０２６",
-        "url": "https://www.eventernote.com/events/499599",
-        "venue": "日本テレビ 番町スタジオ"
       }
     ],
     "name": "Ave Mujica",
-    "updated_at": "2026-12-05T04:59:37Z"
+    "updated_at": "2026-12-05T16:49:47Z"
   },
   "77694": {
     "events": [
@@ -3207,25 +3140,10 @@
       }
     ],
     "name": "学園アイドルマスター",
-    "updated_at": "2026-12-05T04:59:37Z"
+    "updated_at": "2026-12-05T16:49:47Z"
   },
   "77840": {
     "events": [
-      {
-        "day": "2027-07-11",
-        "end_time": "14:15",
-        "id": "502516",
-        "open_time": "12:00",
-        "performers": [
-          "川村玲奈",
-          "松田彩音"
-        ],
-        "place_id": "20451",
-        "start_time": "12:45",
-        "title": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年7月11日)",
-        "url": "https://www.eventernote.com/events/502516",
-        "venue": "静岡県コンベンションアーツセンター「グランシップ」6F 交流ホール"
-      },
       {
         "day": "2027-07-11",
         "end_time": "17:45",
@@ -3239,6 +3157,21 @@
         "start_time": "16:15",
         "title": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月11日)",
         "url": "https://www.eventernote.com/events/502517",
+        "venue": "静岡県コンベンションアーツセンター「グランシップ」6F 交流ホール"
+      },
+      {
+        "day": "2027-07-11",
+        "end_time": "14:15",
+        "id": "502516",
+        "open_time": "12:00",
+        "performers": [
+          "川村玲奈",
+          "松田彩音"
+        ],
+        "place_id": "20451",
+        "start_time": "12:45",
+        "title": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年7月11日)",
+        "url": "https://www.eventernote.com/events/502516",
         "venue": "静岡県コンベンションアーツセンター「グランシップ」6F 交流ホール"
       },
       {
@@ -3545,6 +3478,6 @@
       }
     ],
     "name": "川村玲奈",
-    "updated_at": "2026-12-05T04:59:37Z"
+    "updated_at": "2026-12-05T16:49:47Z"
   }
 }
