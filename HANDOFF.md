@@ -1,175 +1,117 @@
-# HANDOFF — 给新对话的交接说明
+# HANDOFF — 项目维护与交接说明
 
-> 目的：以后要加/减订阅目标时，新对话读完这个文件就能直接改线上仓库，不用重新翻聊天记录。
-
-## 怎么用
-
-把下面这句发给新对话：
-
-```
-读 eventernote-ics/HANDOFF.md，帮我加订阅目标：<艺人名或 eventernote 链接>。
-用 tools/gh.py 直接改线上仓库，改完告诉我。
-```
+> 目的：后续需要增减订阅目标、补团体或时区规则时，新对话读完本文件即可直接按约定修改仓库，无需翻旧聊天记录。
 
 ## 一句话现状
 
-`eventernote-ics/` 是一个 Python 脚本 + GitHub Actions 项目：每天抓 Eventernote 艺人页，生成 `feed.ics`，用 ICSx⁵ 订阅进 Android 系统日历。**活动不写死**，每次运行都重新抓。
+本项目是一个零第三方依赖的 Python 脚本 + GitHub Actions 仓库：每天定时两次（以及配置修改推送时）抓取 Eventernote 艺人页，生成 `feed.ics`，供 ICSx⁵ 订阅进 Android 系统日历。**活动不写死**，每次运行重新抓取。
 
-订阅名单在 `targets.json`，可以本地改，也可以由 AI 通过 `tools/gh.py` 直接提交到 GitHub。
+## 日常增改方式
 
-## 自动增改（AI 用）
+直接修改仓库中的配置文件并提交到 `main`（或提 PR），GitHub Actions 会自动：
+1. `ci.yml`：校验 `targets.json` / `groups.json` / `timezones.json` 并运行 `tests/` 单元测试；
+2. `update.yml`：监听到配置或主脚本变更后自动抓取并更新 `feed.ics`（以及清 jsDelivr 缓存）。
 
-凭证放在仓库**外面**，不会提交：
+### 增删订阅目标（`targets.json`）
 
-- `.secrets/github_token.txt`：fine-grained PAT
-- `.secrets/github_repo.txt`：`owner/repo`
+格式：`[{"name": "艺人名", "id": "纯数字ID"}]`
 
-`tools/gh.py` 的常用命令（在 `eventernote-ics/` 目录下运行）：
-
-```bash
-python tools/gh.py status                 # 仓库、分支、targets 数量、最近一次运行
-python tools/gh.py list                   # 当前订阅名单
-python tools/gh.py search 示例艺人        # 查 ID（只返回真正的搜索结果）
-python tools/gh.py add 示例艺人 12345     # 追加 + 提交 + 触发 workflow
-python tools/gh.py add-url https://www.eventernote.com/actors/示例艺人/12345
-python tools/gh.py remove 12345           # 删除 + 提交 + 触发
-python tools/gh.py dispatch               # 只触发生成
-python tools/gh.py deploy .               # 首次部署整个目录
-python tools/gh.py set-permissions        # 尝试把 Actions 权限设为 write
-```
-
-### 用户说“加 XXX”时的标准流程
-
-1. `python tools/gh.py search XXX`
-2. 如果只有一条结果 → 直接 `add`；如果多条 → 把候选列给用户，让他选（不要猜）
-3. `add` 自带 commit + dispatch，约 1–2 分钟后 `feed.ics` 更新
-4. 回复用户：加了谁、ID、多少条候选、订阅链接不变
-
-### 用户说“删 XXX”时
-
-1. `python tools/gh.py list` 找到对应 ID
-2. `python tools/gh.py remove <id>`
-
-### 凭证缺失时
-
-如果 `.secrets` 不存在，让用户按 README 的“让 AI 自动增改”一节创建 token，**不要**让用户把 token 贴在对话里。
+- `id` 取自 Eventernote 艺人页 URL：`https://www.eventernote.com/actors/<名称>/<id>`
+- 修改后提交推送即可，约 1–2 分钟后 `feed.ics` 自动更新，订阅链接不变。
 
 ## 数据流
 
 ```
 targets.json（订阅名单）
   → https://www.eventernote.com/actors/<id>/events（按日期倒序，20 条/页）
-  → 解析：日期 / 标题 / 会场 / 開場・開演・終演 / 出演者
-  → 按 event id 去重（跨艺人合并）
-  → 会场页取地址 → 时区
-  → 活动页取「関連リンク」→ 官方链接（有缓存）
-  → 生成 feed.ics（覆盖）
-  → GitHub Actions 每天 20:00 UTC（北京时间 04:00）提交
-  → 用户订阅 jsDelivr / Pages 的 feed.ics
+  → 保留最近 7 天及未来活动（单目标失败时自动回退 actors_cache.json 快照）
+  → 解析：日期 / 标题 / 会场 / 開場・開演・終演（支持 24:00+）/ 出演者
+  → 按 event id 去重合并并稳定排序
+  → 会场页取地址 → 时区（日本 Asia/Tokyo；海外 UTC Z）
+  → 活动页取「関連リンク」→ 官方链接（官网优先、X/Twitter 兜底，最多 2 条）
+  → 生成 feed.ics（保留未变事件 DTSTAMP，无实质变化跳过写入）
+  → GitHub Actions 每天 08:00 & 20:00 UTC（北京时间 16:00 & 04:00）+ 配置推送自动提交
 ```
 
 ## 文件职责
 
 | 文件 | 改不改 | 说明 |
 |---|---|---|
-| `targets.json` | **加/减订阅时改这里** | `[{"name": "...", "id": "..."}]` |
-| `eventernote_ics.py` | 一般不动 | 主程序；`ACTORS` 只是 targets.json 缺失时的兜底 |
-| `groups.json` | 加团体时改 | 团体→成员/角色 |
-| `timezones.json` | 海外会场识别不出时改 | 会场/城市/州/国家→IANA 时区 |
-| `tools/gh.py` | 一般不动 | 本地管理脚本（GitHub API） |
-| `requirements.txt` | 一般不动 | `lxml` |
-| `.github/workflows/update.yml` | 一般不动 | 定时任务 |
-| `feed.ics` | **不要手改** | 生成物 |
-| `links_cache.json` / `places_cache.json` | 一般不动 | 缓存；删条目可强制刷新 |
-| `make_sample.py` | 可选 | 生成 `sample.ics` 预览格式 |
+| `targets.json` | **加/减订阅时改这里** | `[{"name": "...", "id": "..."}]`，`id` 必须为纯数字 |
+| `groups.json` | 加团体或子团关系时改 | `{"overall_subunits": {...}, "groups": {...}}` |
+| `timezones.json` | 海外会场识别不出时改 | 会场/城市/州/国家 → IANA 时区 |
+| `eventernote_ics.py` | 一般不动 | 主程序（仅使用 Python 3.10+ 标准库） |
+| `tests/test_eventernote_ics.py` | 改逻辑时同步补充 | 离线单元测试 |
+| `.github/workflows/update.yml` | 一般不动 | 定时 + 配置推送更新 |
+| `.github/workflows/ci.yml` | 一般不动 | 配置校验 + 单元测试 |
+| `feed.ics` | **不要手改** | 自动生成物 |
+| `actors_cache.json` / `links_cache.json` / `places_cache.json` | 一般不动 | 自动维护缓存；删条目可强制刷新 |
+| `make_sample.py` | 可选 | 生成本地 `sample.ics` 预览格式（已 gitignore） |
 
 ## 加团体成员（`groups.json`）
 
-格式：`"団体名": [["声优名", "角色名"], ["只有声优"]]`
-
 ```json
-"示例团体": [
-  ["声优A", "角色A"],
-  ["声优B", "角色B"]
-]
+{
+  "overall_subunits": {
+    "作品总团名": ["子团A", "子团B"]
+  },
+  "groups": {
+    "示例团体": [
+      ["声优A", "角色A"],
+      ["声优B"]
+    ]
+  }
+}
 ```
 
 规则（代码已实现，不要重写）：
 
 - 只有**场次出演者里出现**的成员才会写进括号；没出现的不补。
 - 角色名和声优名都参与匹配（忽略空格差异）。
-- 角色和声优同时出现 → 显示 `角色/声优`。
+- 角色和声优同时出现 → 显示 `角色/声优`；同团内一人多角（如双胞胎角色）若只出现声优名不重复输出。
 - 同一人属于多个团 → **每个团都完整列出**，允许重复，不做全局去重。
-- 作品总条目（如 `アイドルマスターシャイニーカラーズ`、`アイドルマスターSideM`）和小队同时出现 → **只写小队**；没被小队覆盖的人落回个人行。名单在 `eventernote_ics.py` 的 `OVERALL_GROUPS`。
+- `overall_subunits` 中的作品总条目与**它自身对应的子团**同时出现 → **只写子团**；没被子团覆盖的人落回个人行。拼盘场出现无关作品的团体时不会误抑制总团。
 - 角色换过声优 → **只保留最新一任**；旧 CV 不会匹配，出现旧 CV 的场次会当个人处理。
-- 团体名出现在出演者里才展开括号；没出现就按普通名字处理。
-- 表里没有的团体 → 不括号，和纯个人一起放最后一行。
-- 键名必须和 Eventernote 艺人页显示名逐字一致（全角 `＊` `！`、`μ’s` 的 U+2019、SideM 的 `(SideM)` 后缀等），差一个字符就匹配不上。
+- 团体名出现在出演者里才展开括号；不在表里的团体和纯个人一起放最后一行。
+- 键名必须和 Eventernote 艺人页显示名逐字一致（全角 `＊` `！`、`μ’s` 的 U+2019、SideM 的 `(SideM)` 后缀等）。
 
 ## 加时区（`timezones.json`）
 
-优先级：`venues`（会场 ID）→ `cities` → `us_states` → `countries`。
-
-```json
-{
-  "venues": { "2652": "America/Los_Angeles" },
-  "cities": { "Seoul": "Asia/Seoul" },
-  "us_states": { "CA": "America/Los_Angeles" },
-  "countries": { "Republic of Korea": "Asia/Seoul" }
-}
-```
+优先级：`venues`（会场 ID）→ 会场地址与场馆名（`cities` → `us_states` → `countries`）→ 活动标题兜底（`cities` → `countries`）。
 
 - 日本会场自动 `Asia/Tokyo`，不用填。
-- 海外会场第一次遇到会抓 `/places/<id>` 取地址；识别不出 → 按 JST 写，描述里标“时区未识别”，日志提示补表。
-- 改完提交即可，`places_cache.json` 里已有的会场会跳过抓取。
+- 所有时区值会在启动时用 `ZoneInfo` 校验，拼错会直接报配置错误。
+- 海外会场第一次遇到会抓 `/places/<id>` 取地址；抓取失败不会写入缓存；地址识别不出 → 按 JST 写，描述里标“时区未识别”。
 
 ## 不能改的格式约定
 
-- 日本场次：`开场 J10:00（B09:00）`、`开演 J12:00（B11:00）`、`终演 …`，顺序固定 **开场 → 开演 → 终演**。
-- 海外场次：`开演 当地20:00`，**不写 B**。
+- 日本场次：`开场 J10:00（B09:00）`、`开演 J12:00（B11:00）`、`终演 …`，顺序固定 **开场 → 开演 → 终演**，以 `DTSTART;TZID=Asia/Tokyo:` 写入。
+- 海外场次：`开演 当地20:00`，**不写 B**，以 UTC（`DTSTART:...Z`）写入。
 - 事件块 `DTSTART` 用**开演**时间；没有开演时间 → 全天事件 + “时间未定”。
 - 日历名 `推し活`；不写 `VALARM`（提醒交给 ICSx⁵ 默认设置）。
 - 出演者：`出演：` 后分团换行 `・団体（a、b）`，纯个人最后一行。
-- 链接：正文与第一条链接之间**空两行**，链接之间**空一行**，官方链接在 Eventernote 链接**上面**。
+- 链接：正文与第一条链接之间**空两行**，链接之间**空一行**，官方链接在 Eventernote 链接**上面**（最多 2 条，官网优先、X/Twitter 兜底）。
 - `UID` 固定 `eventernote-<event id>@eventernote-ics`——**不要改**，改了会在日历里出现重复。
 - 不写“来源”行。
 
 ## 缓存
 
-- `links_cache.json`：`event id → 官方链接列表`。活动页后来补链接不会更新；删掉对应条目即可重抓。
-- `places_cache.json`：`会场 id → {address, overseas}`。删掉可重新取地址。
-- 两个文件都由 workflow 自动提交，不用手动维护。
+- `actors_cache.json`：`actor id → 最近一次成功抓取的活动快照`。单艺人失败时自动回退；若全部艺人失败则报错退出，保护原 `feed.ics`。
+- `links_cache.json`：`event id → 官方链接列表`（空结果记录 `checked_at`，超过 3 天自动复查；抓取失败不写入缓存；过期活动自动清理）。
+- `places_cache.json`：`会场 id → {address, overseas}`（抓取失败不写入缓存；删条目可重抓）。
 
 ## 验证清单
 
-- [ ] `python tools/gh.py status` 显示 targets 数量正确
-- [ ] `python eventernote_ics.py` 无异常
-- [ ] 输出 `Merged: N unique events`，N 与预期接近
-- [ ] `non-JST events` 数量符合预期（没有海外场就是 0）
-- [ ] `feed.ics` 里 `BEGIN:VEVENT` 数量 = N，无超过 75 字节的行
-- [ ] 抽一场：`SUMMARY`、`DTSTART;TZID=`、`DESCRIPTION` 的换行/空行正确
-- [ ] 同一活动没有出现两条（UID 唯一）
-- [ ] 有官方链接的场次，官方链接在 Eventernote 链接上面
-
-## 常见故障
-
-| 症状 | 原因 |
-|---|---|
-| Actions 失败 | `contents: write` 没开；或网络问题 |
-| 订阅 404 | 仓库不是 public；首次 workflow 没跑完 |
-| 重复事件 | 旧的 Eventernote 订阅没删；或有人改了 `UID` |
-| 更新不出现 | ICSx⁵ 同步间隔；workflow 每次更新后会自动清 jsDelivr 缓存 |
-| 时间差 1 小时 | 手机时区不是北京（日本/中国无夏令时） |
-| 海外时间错 | 时区表没命中，描述里会有“时区未识别” |
-| `gh.py` 401/403 | token 过期、权限不足、repo 名写错 |
-| 抓取报错 | Eventernote 页面结构变了，检查 `parse_actor_page` 的 XPath |
+- [ ] `python eventernote_ics.py --validate-only` 通过
+- [ ] `python -m unittest discover -s tests -v` 全部通过
+- [ ] `python make_sample.py` 生成的 `sample.ics` 格式正确，无超过 75 字节的行
+- [ ] （有网环境）`python eventernote_ics.py` 无异常，`feed.ics` 中 UID 唯一、官方链接在 Eventernote 链接上面
 
 ## 不要做
 
 - 不要把活动列表写死进代码或 JSON。
 - 不要改 `UID` 格式。
 - 不要加 `VALARM`。
-- 不要把 `.secrets` 提交进仓库，也不要在对话里贴 token。
-- 不要提交 `feed_preview.txt`、`sample_preview.txt` 这类调试文件。
-- 不要在 CI 里设 `EVENTERNOTE_INSECURE=1`（那是本地沙箱调试用的）。
-- 不要用批量并发抓取；脚本自带 0.8s 间隔，保持。
+- 不要提交 `sample.ics`、`*_preview.txt`、`search_sample.html`、`tz_report.txt` 这类调试文件。
+- 不要在 CI 里设 `EVENTERNOTE_INSECURE=1`（仅用于本地调试）。
+- 不要用批量并发抓取；脚本自带 0.8s 限速间隔，保持。
