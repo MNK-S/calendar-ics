@@ -277,7 +277,7 @@
       }
     ],
     "name": "Roselia",
-    "updated_at": "2026-12-06T01:29:41Z"
+    "updated_at": "2026-12-06T16:50:23Z"
   },
   "30284": {
     "events": [
@@ -1424,7 +1424,7 @@
       }
     ],
     "name": "林鼓子",
-    "updated_at": "2026-12-06T01:29:41Z"
+    "updated_at": "2026-12-06T16:50:23Z"
   },
   "39397": {
     "events": [
@@ -1776,7 +1776,7 @@
       }
     ],
     "name": "RAISE A SUILEN",
-    "updated_at": "2026-12-06T01:29:41Z"
+    "updated_at": "2026-12-06T16:50:23Z"
   },
   "55045": {
     "events": [
@@ -2236,7 +2236,7 @@
       }
     ],
     "name": "渡瀬結月",
-    "updated_at": "2026-12-06T01:29:41Z"
+    "updated_at": "2026-12-06T16:50:23Z"
   },
   "66346": {
     "events": [
@@ -2577,7 +2577,7 @@
       }
     ],
     "name": "MyGO!!!!!",
-    "updated_at": "2026-12-06T01:29:41Z"
+    "updated_at": "2026-12-06T16:50:23Z"
   },
   "70564": {
     "events": [
@@ -2978,7 +2978,7 @@
       }
     ],
     "name": "Ave Mujica",
-    "updated_at": "2026-12-06T01:29:41Z"
+    "updated_at": "2026-12-06T16:50:23Z"
   },
   "77694": {
     "events": [
@@ -3140,7 +3140,7 @@
       }
     ],
     "name": "学園アイドルマスター",
-    "updated_at": "2026-12-06T01:29:41Z"
+    "updated_at": "2026-12-06T16:50:23Z"
   },
   "77840": {
     "events": [
@@ -3206,22 +3206,6 @@
       },
       {
         "day": "2027-03-21",
-        "end_time": "16:30",
-        "id": "502291",
-        "open_time": null,
-        "performers": [
-          "伊藤舞音",
-          "浅見香月",
-          "川村玲奈"
-        ],
-        "place_id": "26533",
-        "start_time": "15:00",
-        "title": "OKAZU BANQUET ～３食おかづ付き！1食目",
-        "url": "https://www.eventernote.com/events/502291",
-        "venue": "歌舞伎町劇場"
-      },
-      {
-        "day": "2027-03-21",
         "end_time": "19:00",
         "id": "502293",
         "open_time": null,
@@ -3234,6 +3218,22 @@
         "start_time": "17:30",
         "title": "OKAZU BANQUET ～３食おかづ付き！2食目",
         "url": "https://www.eventernote.com/events/502293",
+        "venue": "歌舞伎町劇場"
+      },
+      {
+        "day": "2027-03-21",
+        "end_time": "16:30",
+        "id": "502291",
+        "open_time": null,
+        "performers": [
+          "伊藤舞音",
+          "浅見香月",
+          "川村玲奈"
+        ],
+        "place_id": "26533",
+        "start_time": "15:00",
+        "title": "OKAZU BANQUET ～３食おかづ付き！1食目",
+        "url": "https://www.eventernote.com/events/502291",
         "venue": "歌舞伎町劇場"
       },
       {
@@ -3420,20 +3420,6 @@
       },
       {
         "day": "2026-12-06",
-        "end_time": "16:30",
-        "id": "499290",
-        "open_time": null,
-        "performers": [
-          "川村玲奈"
-        ],
-        "place_id": "10549",
-        "start_time": "15:40",
-        "title": "星空朗読会 ゲスト：川村 玲奈 様(15時40分の回)",
-        "url": "https://www.eventernote.com/events/499290",
-        "venue": "あすたむらんど徳島"
-      },
-      {
-        "day": "2026-12-06",
         "end_time": "13:50",
         "id": "499289",
         "open_time": null,
@@ -3447,37 +3433,21 @@
         "venue": "あすたむらんど徳島"
       },
       {
-        "day": "2026-11-29",
-        "end_time": "15:30",
-        "id": "485534",
-        "open_time": "13:15",
+        "day": "2026-12-06",
+        "end_time": "16:30",
+        "id": "499290",
+        "open_time": null,
         "performers": [
-          "湊みや",
           "川村玲奈"
         ],
-        "place_id": "488",
-        "start_time": "14:00",
-        "title": "『湊みやの一枚いいですか？』〜1st Location 福岡編〜【ゲスト：川村玲奈】昼の部",
-        "url": "https://www.eventernote.com/events/485534",
-        "venue": "雷5656会館ときわホール"
-      },
-      {
-        "day": "2026-11-29",
-        "end_time": "19:00",
-        "id": "485535",
-        "open_time": "16:45",
-        "performers": [
-          "湊みや",
-          "川村玲奈"
-        ],
-        "place_id": "488",
-        "start_time": "17:30",
-        "title": "『湊みやの一枚いいですか？』〜1st Location 福岡編〜【ゲスト：川村玲奈】夜の部",
-        "url": "https://www.eventernote.com/events/485535",
-        "venue": "雷5656会館ときわホール"
+        "place_id": "10549",
+        "start_time": "15:40",
+        "title": "星空朗読会 ゲスト：川村 玲奈 様(15時40分の回)",
+        "url": "https://www.eventernote.com/events/499290",
+        "venue": "あすたむらんど徳島"
       }
     ],
     "name": "川村玲奈",
-    "updated_at": "2026-12-06T01:29:41Z"
+    "updated_at": "2026-12-06T16:50:23Z"
   }
 }

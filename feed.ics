@@ -19,38 +19,6 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eventernote-485534@eventernote-ics
-DTSTAMP:20261205T045937Z
-DTSTART;TZID=Asia/Tokyo:20261129T140000
-DTEND;TZID=Asia/Tokyo:20261129T153000
-SUMMARY:『湊みやの一枚いいですか？』〜1st Location 福岡編
- 〜【ゲスト：川村玲奈】昼の部
-LOCATION:雷5656会館ときわホール
-URL:https://www.eventernote.com/events/485534
-DESCRIPTION:开场 J13:15（B12:15）\n开演 J14:00（B13:00）\n终演 J1
- 5:30（B14:30）\n出演：\n・湊みや、川村玲奈\n\n\nhttps://ch.n
- icovideo.jp/voicegarage/blomaga/ar2234739\n\nhttps://www.eventernote.com/e
- vents/485534
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:eventernote-485535@eventernote-ics
-DTSTAMP:20261205T045937Z
-DTSTART;TZID=Asia/Tokyo:20261129T173000
-DTEND;TZID=Asia/Tokyo:20261129T190000
-SUMMARY:『湊みやの一枚いいですか？』〜1st Location 福岡編
- 〜【ゲスト：川村玲奈】夜の部
-LOCATION:雷5656会館ときわホール
-URL:https://www.eventernote.com/events/485535
-DESCRIPTION:开场 J16:45（B15:45）\n开演 J17:30（B16:30）\n终演 J1
- 9:00（B18:00）\n出演：\n・湊みや、川村玲奈\n\n\nhttps://ch.n
- icovideo.jp/voicegarage/blomaga/ar2234739\n\nhttps://www.eventernote.com/e
- vents/485535
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:eventernote-485637@eventernote-ics
 DTSTAMP:20261205T045937Z
 DTSTART;TZID=Asia/Tokyo:20261201T190000
