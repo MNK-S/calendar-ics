@@ -356,7 +356,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-486245@eventernote-ics
-DTSTAMP:20261205T021029Z
+DTSTAMP:20261207T212714Z
 DTSTART;TZID=Asia/Tokyo:20270108T130000
 DTEND;TZID=Asia/Tokyo:20270108T180000
 SUMMARY:ブシロード新春大発表会2027
@@ -369,9 +369,10 @@ DESCRIPTION:开场 J11:30（B10:30）\n开演 J13:00（B12:00）\n终演 J1
  、森嶋秀太、小山百代、岩田陽葵、小泉萌香、相羽あ
  いな、大友海、佐藤たかみち、真野拓実、川上将大、
  西葉瑞希、安藤千伽奈、河内美里、新田恵海、伊藤麻
- 希、古沢稀杏、梨杏\n\n\nhttps://bushiroad.com/2027newyear_launch_
- event\n\nhttps://bushiroad.com/2027newyear_launch_event_part1\n\nhttps://w
- ww.eventernote.com/events/486245
+ 希、古沢稀杏、梨杏、前田誠二、柳田淳一、西尾夕香\n
+ \n\nhttps://bushiroad.com/2027newyear_launch_event\n\nhttps://bushiroad.co
+ m/2027newyear_launch_event_part1\n\nhttps://www.eventernote.com/events/486
+ 245
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
