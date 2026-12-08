@@ -277,7 +277,7 @@
       }
     ],
     "name": "Roselia",
-    "updated_at": "2026-12-07T21:27:14Z"
+    "updated_at": "2026-12-08T20:02:10Z"
   },
   "30284": {
     "events": [
@@ -1427,7 +1427,7 @@
       }
     ],
     "name": "林鼓子",
-    "updated_at": "2026-12-07T21:27:14Z"
+    "updated_at": "2026-12-08T20:02:10Z"
   },
   "39397": {
     "events": [
@@ -1779,7 +1779,7 @@
       }
     ],
     "name": "RAISE A SUILEN",
-    "updated_at": "2026-12-07T21:27:14Z"
+    "updated_at": "2026-12-08T20:02:10Z"
   },
   "55045": {
     "events": [
@@ -2219,30 +2219,10 @@
         "title": "EVANESCENCE 2026 JAPAN 東京公演 12/2",
         "url": "https://www.eventernote.com/events/485638",
         "venue": "SGC HALL ARIAKE(SGCホール有明)"
-      },
-      {
-        "day": "2026-12-01",
-        "end_time": "21:00",
-        "id": "485637",
-        "open_time": "18:00",
-        "performers": [
-          "Evanescence",
-          "Ave Mujica",
-          "佐々木李子",
-          "渡瀬結月",
-          "岡田夢以",
-          "米澤茜",
-          "高尾奏音"
-        ],
-        "place_id": "26299",
-        "start_time": "19:00",
-        "title": "EVANESCENCE 2026 JAPAN 東京公演 12/1",
-        "url": "https://www.eventernote.com/events/485637",
-        "venue": "SGC HALL ARIAKE(SGCホール有明)"
       }
     ],
     "name": "渡瀬結月",
-    "updated_at": "2026-12-07T21:27:14Z"
+    "updated_at": "2026-12-08T20:02:10Z"
   },
   "66346": {
     "events": [
@@ -2586,7 +2566,7 @@
       }
     ],
     "name": "MyGO!!!!!",
-    "updated_at": "2026-12-07T21:27:14Z"
+    "updated_at": "2026-12-08T20:02:10Z"
   },
   "70564": {
     "events": [
@@ -2967,30 +2947,10 @@
         "title": "EVANESCENCE 2026 JAPAN 東京公演 12/2",
         "url": "https://www.eventernote.com/events/485638",
         "venue": "SGC HALL ARIAKE(SGCホール有明)"
-      },
-      {
-        "day": "2026-12-01",
-        "end_time": "21:00",
-        "id": "485637",
-        "open_time": "18:00",
-        "performers": [
-          "Evanescence",
-          "Ave Mujica",
-          "佐々木李子",
-          "渡瀬結月",
-          "岡田夢以",
-          "米澤茜",
-          "高尾奏音"
-        ],
-        "place_id": "26299",
-        "start_time": "19:00",
-        "title": "EVANESCENCE 2026 JAPAN 東京公演 12/1",
-        "url": "https://www.eventernote.com/events/485637",
-        "venue": "SGC HALL ARIAKE(SGCホール有明)"
       }
     ],
     "name": "Ave Mujica",
-    "updated_at": "2026-12-07T21:27:14Z"
+    "updated_at": "2026-12-08T20:02:10Z"
   },
   "77694": {
     "events": [
@@ -3152,7 +3112,7 @@
       }
     ],
     "name": "学園アイドルマスター",
-    "updated_at": "2026-12-07T21:27:14Z"
+    "updated_at": "2026-12-08T20:02:10Z"
   },
   "77840": {
     "events": [
@@ -3460,6 +3420,6 @@
       }
     ],
     "name": "川村玲奈",
-    "updated_at": "2026-12-07T21:27:14Z"
+    "updated_at": "2026-12-08T20:02:10Z"
   }
 }
