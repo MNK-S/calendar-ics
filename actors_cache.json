@@ -277,7 +277,7 @@
       }
     ],
     "name": "Roselia",
-    "updated_at": "2026-12-09T23:06:51Z"
+    "updated_at": "2026-12-11T01:08:32Z"
   },
   "30284": {
     "events": [
@@ -1427,7 +1427,7 @@
       }
     ],
     "name": "林鼓子",
-    "updated_at": "2026-12-09T23:06:51Z"
+    "updated_at": "2026-12-11T01:08:32Z"
   },
   "39397": {
     "events": [
@@ -1779,7 +1779,7 @@
       }
     ],
     "name": "RAISE A SUILEN",
-    "updated_at": "2026-12-09T23:06:51Z"
+    "updated_at": "2026-12-11T01:08:32Z"
   },
   "55045": {
     "events": [
@@ -2202,7 +2202,7 @@
       }
     ],
     "name": "渡瀬結月",
-    "updated_at": "2026-12-09T23:06:51Z"
+    "updated_at": "2026-12-11T01:08:32Z"
   },
   "66346": {
     "events": [
@@ -2546,7 +2546,7 @@
       }
     ],
     "name": "MyGO!!!!!",
-    "updated_at": "2026-12-09T23:06:51Z"
+    "updated_at": "2026-12-11T01:08:32Z"
   },
   "70564": {
     "events": [
@@ -2910,7 +2910,7 @@
       }
     ],
     "name": "Ave Mujica",
-    "updated_at": "2026-12-09T23:06:51Z"
+    "updated_at": "2026-12-11T01:08:32Z"
   },
   "77694": {
     "events": [
@@ -2944,22 +2944,6 @@
       },
       {
         "day": "2027-03-14",
-        "end_time": "13:00",
-        "id": "500473",
-        "open_time": "11:00",
-        "performers": [
-          "学園アイドルマスター",
-          "安倍彩野夏",
-          "川村玲奈"
-        ],
-        "place_id": "2234",
-        "start_time": "12:00",
-        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
-        "url": "https://www.eventernote.com/events/500473",
-        "venue": "アニメイト大阪日本橋 5Fイベントホール"
-      },
-      {
-        "day": "2027-03-14",
         "end_time": "16:00",
         "id": "500474",
         "open_time": "14:00",
@@ -2972,6 +2956,22 @@
         "start_time": "15:00",
         "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
         "url": "https://www.eventernote.com/events/500474",
+        "venue": "アニメイト大阪日本橋 5Fイベントホール"
+      },
+      {
+        "day": "2027-03-14",
+        "end_time": "13:00",
+        "id": "500473",
+        "open_time": "11:00",
+        "performers": [
+          "学園アイドルマスター",
+          "安倍彩野夏",
+          "川村玲奈"
+        ],
+        "place_id": "2234",
+        "start_time": "12:00",
+        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
+        "url": "https://www.eventernote.com/events/500473",
         "venue": "アニメイト大阪日本橋 5Fイベントホール"
       },
       {
@@ -3008,22 +3008,6 @@
       },
       {
         "day": "2027-03-06",
-        "end_time": "13:00",
-        "id": "500469",
-        "open_time": "11:00",
-        "performers": [
-          "学園アイドルマスター",
-          "安倍彩野夏",
-          "春咲暖"
-        ],
-        "place_id": "11327",
-        "start_time": "12:00",
-        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 3月6日【1回目】",
-        "url": "https://www.eventernote.com/events/500469",
-        "venue": "アニメイト秋葉原1号館 7F"
-      },
-      {
-        "day": "2027-03-06",
         "end_time": "16:00",
         "id": "500470",
         "open_time": "14:00",
@@ -3039,20 +3023,20 @@
         "venue": "アニメイト秋葉原1号館 7F"
       },
       {
-        "day": "2027-02-23",
+        "day": "2027-03-06",
         "end_time": "13:00",
-        "id": "500467",
+        "id": "500469",
         "open_time": "11:00",
         "performers": [
           "学園アイドルマスター",
           "安倍彩野夏",
-          "伊藤舞音"
+          "春咲暖"
         ],
-        "place_id": "13860",
+        "place_id": "11327",
         "start_time": "12:00",
-        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【1回目】",
-        "url": "https://www.eventernote.com/events/500467",
-        "venue": "アニメイト池袋本店 9F animate hall BLACK"
+        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 3月6日【1回目】",
+        "url": "https://www.eventernote.com/events/500469",
+        "venue": "アニメイト秋葉原1号館 7F"
       },
       {
         "day": "2027-02-23",
@@ -3069,10 +3053,26 @@
         "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【2回目】",
         "url": "https://www.eventernote.com/events/500468",
         "venue": "アニメイト池袋本店 9F animate hall BLACK"
+      },
+      {
+        "day": "2027-02-23",
+        "end_time": "13:00",
+        "id": "500467",
+        "open_time": "11:00",
+        "performers": [
+          "学園アイドルマスター",
+          "安倍彩野夏",
+          "伊藤舞音"
+        ],
+        "place_id": "13860",
+        "start_time": "12:00",
+        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【1回目】",
+        "url": "https://www.eventernote.com/events/500467",
+        "venue": "アニメイト池袋本店 9F animate hall BLACK"
       }
     ],
     "name": "学園アイドルマスター",
-    "updated_at": "2026-12-09T23:06:51Z"
+    "updated_at": "2026-12-11T01:08:32Z"
   },
   "77840": {
     "events": [
@@ -3170,22 +3170,6 @@
       },
       {
         "day": "2027-03-14",
-        "end_time": "13:00",
-        "id": "500473",
-        "open_time": "11:00",
-        "performers": [
-          "学園アイドルマスター",
-          "安倍彩野夏",
-          "川村玲奈"
-        ],
-        "place_id": "2234",
-        "start_time": "12:00",
-        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
-        "url": "https://www.eventernote.com/events/500473",
-        "venue": "アニメイト大阪日本橋 5Fイベントホール"
-      },
-      {
-        "day": "2027-03-14",
         "end_time": "16:00",
         "id": "500474",
         "open_time": "14:00",
@@ -3198,6 +3182,22 @@
         "start_time": "15:00",
         "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
         "url": "https://www.eventernote.com/events/500474",
+        "venue": "アニメイト大阪日本橋 5Fイベントホール"
+      },
+      {
+        "day": "2027-03-14",
+        "end_time": "13:00",
+        "id": "500473",
+        "open_time": "11:00",
+        "performers": [
+          "学園アイドルマスター",
+          "安倍彩野夏",
+          "川村玲奈"
+        ],
+        "place_id": "2234",
+        "start_time": "12:00",
+        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
+        "url": "https://www.eventernote.com/events/500473",
         "venue": "アニメイト大阪日本橋 5Fイベントホール"
       },
       {
@@ -3380,6 +3380,6 @@
       }
     ],
     "name": "川村玲奈",
-    "updated_at": "2026-12-09T23:06:51Z"
+    "updated_at": "2026-12-11T01:08:32Z"
   }
 }
