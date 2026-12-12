@@ -277,7 +277,7 @@
       }
     ],
     "name": "Roselia",
-    "updated_at": "2026-12-11T01:08:32Z"
+    "updated_at": "2026-12-12T01:11:28Z"
   },
   "30284": {
     "events": [
@@ -1427,7 +1427,7 @@
       }
     ],
     "name": "林鼓子",
-    "updated_at": "2026-12-11T01:08:32Z"
+    "updated_at": "2026-12-12T01:11:28Z"
   },
   "39397": {
     "events": [
@@ -1779,7 +1779,7 @@
       }
     ],
     "name": "RAISE A SUILEN",
-    "updated_at": "2026-12-11T01:08:32Z"
+    "updated_at": "2026-12-12T01:11:28Z"
   },
   "55045": {
     "events": [
@@ -2179,30 +2179,10 @@
         "title": "ぷるるんゆづきちゃん 第五回",
         "url": "https://www.eventernote.com/events/502178",
         "venue": "NATSLIVE CAFE表参道(旧cookpadLive cafe 表参道)"
-      },
-      {
-        "day": "2026-12-04",
-        "end_time": "21:00",
-        "id": "485639",
-        "open_time": "18:00",
-        "performers": [
-          "Evanescence",
-          "Ave Mujica",
-          "佐々木李子",
-          "渡瀬結月",
-          "岡田夢以",
-          "米澤茜",
-          "高尾奏音"
-        ],
-        "place_id": "3889",
-        "start_time": "19:00",
-        "title": "EVANESCENCE 2026 JAPAN 大阪公演",
-        "url": "https://www.eventernote.com/events/485639",
-        "venue": "Zepp Osaka Bayside"
       }
     ],
     "name": "渡瀬結月",
-    "updated_at": "2026-12-11T01:08:32Z"
+    "updated_at": "2026-12-12T01:11:28Z"
   },
   "66346": {
     "events": [
@@ -2546,7 +2526,7 @@
       }
     ],
     "name": "MyGO!!!!!",
-    "updated_at": "2026-12-11T01:08:32Z"
+    "updated_at": "2026-12-12T01:11:28Z"
   },
   "70564": {
     "events": [
@@ -2887,30 +2867,10 @@
         "title": "ブシロード新春大発表会2027",
         "url": "https://www.eventernote.com/events/486245",
         "venue": "Kanadevia Hall(TOKYO DOME CITY HALL)"
-      },
-      {
-        "day": "2026-12-04",
-        "end_time": "21:00",
-        "id": "485639",
-        "open_time": "18:00",
-        "performers": [
-          "Evanescence",
-          "Ave Mujica",
-          "佐々木李子",
-          "渡瀬結月",
-          "岡田夢以",
-          "米澤茜",
-          "高尾奏音"
-        ],
-        "place_id": "3889",
-        "start_time": "19:00",
-        "title": "EVANESCENCE 2026 JAPAN 大阪公演",
-        "url": "https://www.eventernote.com/events/485639",
-        "venue": "Zepp Osaka Bayside"
       }
     ],
     "name": "Ave Mujica",
-    "updated_at": "2026-12-11T01:08:32Z"
+    "updated_at": "2026-12-12T01:11:28Z"
   },
   "77694": {
     "events": [
@@ -3072,7 +3032,7 @@
       }
     ],
     "name": "学園アイドルマスター",
-    "updated_at": "2026-12-11T01:08:32Z"
+    "updated_at": "2026-12-12T01:11:28Z"
   },
   "77840": {
     "events": [
@@ -3380,6 +3340,6 @@
       }
     ],
     "name": "川村玲奈",
-    "updated_at": "2026-12-11T01:08:32Z"
+    "updated_at": "2026-12-12T01:11:28Z"
   }
 }

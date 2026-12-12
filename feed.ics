@@ -19,22 +19,6 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eventernote-485639@eventernote-ics
-DTSTAMP:20261205T045937Z
-DTSTART;TZID=Asia/Tokyo:20261204T190000
-DTEND;TZID=Asia/Tokyo:20261204T210000
-SUMMARY:EVANESCENCE 2026 JAPAN 大阪公演
-LOCATION:Zepp Osaka Bayside
-URL:https://www.eventernote.com/events/485639
-DESCRIPTION:开场 J18:00（B17:00）\n开演 J19:00（B18:00）\n终演 J2
- 1:00（B20:00）\n出演：\n・Ave Mujica（佐々木李子、渡瀬結
- 月、岡田夢以、米澤茜、高尾奏音）\n・Evanescence\n\n\nhttp
- s://www.creativeman.co.jp/artist/2026/12evanescence/\n\nhttps://www.evente
- rnote.com/events/485639
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:eventernote-499289@eventernote-ics
 DTSTAMP:20261205T021029Z
 DTSTART;TZID=Asia/Tokyo:20261206T130000
