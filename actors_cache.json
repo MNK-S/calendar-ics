@@ -277,7 +277,7 @@
       }
     ],
     "name": "Roselia",
-    "updated_at": "2026-12-12T23:42:53Z"
+    "updated_at": "2026-12-13T23:29:59Z"
   },
   "30284": {
     "events": [
@@ -1427,7 +1427,7 @@
       }
     ],
     "name": "林鼓子",
-    "updated_at": "2026-12-12T23:42:53Z"
+    "updated_at": "2026-12-13T23:29:59Z"
   },
   "39397": {
     "events": [
@@ -1779,7 +1779,7 @@
       }
     ],
     "name": "RAISE A SUILEN",
-    "updated_at": "2026-12-12T23:42:53Z"
+    "updated_at": "2026-12-13T23:29:59Z"
   },
   "55045": {
     "events": [
@@ -2182,7 +2182,7 @@
       }
     ],
     "name": "渡瀬結月",
-    "updated_at": "2026-12-12T23:42:53Z"
+    "updated_at": "2026-12-13T23:29:59Z"
   },
   "66346": {
     "events": [
@@ -2526,7 +2526,7 @@
       }
     ],
     "name": "MyGO!!!!!",
-    "updated_at": "2026-12-12T23:42:53Z"
+    "updated_at": "2026-12-13T23:29:59Z"
   },
   "70564": {
     "events": [
@@ -2870,7 +2870,7 @@
       }
     ],
     "name": "Ave Mujica",
-    "updated_at": "2026-12-12T23:42:53Z"
+    "updated_at": "2026-12-13T23:29:59Z"
   },
   "77694": {
     "events": [
@@ -2904,22 +2904,6 @@
       },
       {
         "day": "2027-03-14",
-        "end_time": "16:00",
-        "id": "500474",
-        "open_time": "14:00",
-        "performers": [
-          "学園アイドルマスター",
-          "安倍彩野夏",
-          "川村玲奈"
-        ],
-        "place_id": "2234",
-        "start_time": "15:00",
-        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
-        "url": "https://www.eventernote.com/events/500474",
-        "venue": "アニメイト大阪日本橋 5Fイベントホール"
-      },
-      {
-        "day": "2027-03-14",
         "end_time": "13:00",
         "id": "500473",
         "open_time": "11:00",
@@ -2932,6 +2916,22 @@
         "start_time": "12:00",
         "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
         "url": "https://www.eventernote.com/events/500473",
+        "venue": "アニメイト大阪日本橋 5Fイベントホール"
+      },
+      {
+        "day": "2027-03-14",
+        "end_time": "16:00",
+        "id": "500474",
+        "open_time": "14:00",
+        "performers": [
+          "学園アイドルマスター",
+          "安倍彩野夏",
+          "川村玲奈"
+        ],
+        "place_id": "2234",
+        "start_time": "15:00",
+        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
+        "url": "https://www.eventernote.com/events/500474",
         "venue": "アニメイト大阪日本橋 5Fイベントホール"
       },
       {
@@ -3032,7 +3032,7 @@
       }
     ],
     "name": "学園アイドルマスター",
-    "updated_at": "2026-12-12T23:42:53Z"
+    "updated_at": "2026-12-13T23:29:59Z"
   },
   "77840": {
     "events": [
@@ -3130,22 +3130,6 @@
       },
       {
         "day": "2027-03-14",
-        "end_time": "16:00",
-        "id": "500474",
-        "open_time": "14:00",
-        "performers": [
-          "学園アイドルマスター",
-          "安倍彩野夏",
-          "川村玲奈"
-        ],
-        "place_id": "2234",
-        "start_time": "15:00",
-        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
-        "url": "https://www.eventernote.com/events/500474",
-        "venue": "アニメイト大阪日本橋 5Fイベントホール"
-      },
-      {
-        "day": "2027-03-14",
         "end_time": "13:00",
         "id": "500473",
         "open_time": "11:00",
@@ -3158,6 +3142,22 @@
         "start_time": "12:00",
         "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
         "url": "https://www.eventernote.com/events/500473",
+        "venue": "アニメイト大阪日本橋 5Fイベントホール"
+      },
+      {
+        "day": "2027-03-14",
+        "end_time": "16:00",
+        "id": "500474",
+        "open_time": "14:00",
+        "performers": [
+          "学園アイドルマスター",
+          "安倍彩野夏",
+          "川村玲奈"
+        ],
+        "place_id": "2234",
+        "start_time": "15:00",
+        "title": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
+        "url": "https://www.eventernote.com/events/500474",
         "venue": "アニメイト大阪日本橋 5Fイベントホール"
       },
       {
@@ -3204,27 +3204,6 @@
       },
       {
         "day": "2027-01-30",
-        "end_time": "14:30",
-        "id": "499362",
-        "open_time": "12:15",
-        "performers": [
-          "堀金蒼平",
-          "村井雄治",
-          "柳澤美月",
-          "山崎直宣",
-          "川村玲奈",
-          "波間まさし",
-          "清水大登",
-          "花まどか"
-        ],
-        "place_id": "11623",
-        "start_time": "13:00",
-        "title": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 マチネ",
-        "url": "https://www.eventernote.com/events/499362",
-        "venue": "武蔵野芸能劇場 小劇場"
-      },
-      {
-        "day": "2027-01-30",
         "end_time": "18:30",
         "id": "499363",
         "open_time": "16:15",
@@ -3242,6 +3221,27 @@
         "start_time": "17:00",
         "title": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 ソワレ",
         "url": "https://www.eventernote.com/events/499363",
+        "venue": "武蔵野芸能劇場 小劇場"
+      },
+      {
+        "day": "2027-01-30",
+        "end_time": "14:30",
+        "id": "499362",
+        "open_time": "12:15",
+        "performers": [
+          "堀金蒼平",
+          "村井雄治",
+          "柳澤美月",
+          "山崎直宣",
+          "川村玲奈",
+          "波間まさし",
+          "清水大登",
+          "花まどか"
+        ],
+        "place_id": "11623",
+        "start_time": "13:00",
+        "title": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 マチネ",
+        "url": "https://www.eventernote.com/events/499362",
         "venue": "武蔵野芸能劇場 小劇場"
       },
       {
@@ -3309,37 +3309,9 @@
         "title": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2026年12月13日)",
         "url": "https://www.eventernote.com/events/489223",
         "venue": "MIRAIEリアン コミュニティホール七間町"
-      },
-      {
-        "day": "2026-12-06",
-        "end_time": "16:30",
-        "id": "499290",
-        "open_time": null,
-        "performers": [
-          "川村玲奈"
-        ],
-        "place_id": "10549",
-        "start_time": "15:40",
-        "title": "星空朗読会 ゲスト：川村 玲奈 様(15時40分の回)",
-        "url": "https://www.eventernote.com/events/499290",
-        "venue": "あすたむらんど徳島"
-      },
-      {
-        "day": "2026-12-06",
-        "end_time": "13:50",
-        "id": "499289",
-        "open_time": null,
-        "performers": [
-          "川村玲奈"
-        ],
-        "place_id": "10549",
-        "start_time": "13:00",
-        "title": "星空朗読会 ゲスト：川村 玲奈 様(13時の回)",
-        "url": "https://www.eventernote.com/events/499289",
-        "venue": "あすたむらんど徳島"
       }
     ],
     "name": "川村玲奈",
-    "updated_at": "2026-12-12T23:42:53Z"
+    "updated_at": "2026-12-13T23:29:59Z"
   }
 }

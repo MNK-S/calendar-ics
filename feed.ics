@@ -19,34 +19,6 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eventernote-499289@eventernote-ics
-DTSTAMP:20261205T021029Z
-DTSTART;TZID=Asia/Tokyo:20261206T130000
-DTEND;TZID=Asia/Tokyo:20261206T135000
-SUMMARY:星空朗読会 ゲスト：川村 玲奈 様(13時の回)
-LOCATION:あすたむらんど徳島
-URL:https://www.eventernote.com/events/499289
-DESCRIPTION:开演 J13:00（B12:00）\n终演 J13:50（B12:50）\n出演：
- \n・川村玲奈\n\n\nhttps://asutamuland.jp/events/event/16134/\n\nhttps
- ://www.eventernote.com/events/499289
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:eventernote-499290@eventernote-ics
-DTSTAMP:20261205T021029Z
-DTSTART;TZID=Asia/Tokyo:20261206T154000
-DTEND;TZID=Asia/Tokyo:20261206T163000
-SUMMARY:星空朗読会 ゲスト：川村 玲奈 様(15時40分の回)
-LOCATION:あすたむらんど徳島
-URL:https://www.eventernote.com/events/499290
-DESCRIPTION:开演 J15:40（B14:40）\n终演 J16:30（B15:30）\n出演：
- \n・川村玲奈\n\n\nhttps://asutamuland.jp/events/event/15413/\n\nhttps
- ://www.eventernote.com/events/499290
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:eventernote-489222@eventernote-ics
 DTSTAMP:20261205T045937Z
 DTSTART;TZID=Asia/Tokyo:20261213T124500
