@@ -691,16 +691,58 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:eventernote-504398@eventernote-ics
+DTSTAMP:20261216T032917Z
+DTSTART;TZID=Asia/Tokyo:20270207T110000
+DTEND;TZID=Asia/Tokyo:20270207T131000
+SUMMARY:映画『ラブライブ！虹ヶ咲学園スクールアイドル
+ 同好会 完結編 最終章』公開記念舞台挨拶 11:00の回
+LOCATION:丸の内ピカデリー1
+URL:https://www.eventernote.com/events/504398
+DESCRIPTION:开演 J11:00（B10:00）\n终演 J13:10（B12:10）\n出演：
+ \n・虹ヶ咲学園スクールアイドル同好会（大西亜玖璃、
+ 相良茉優、前田佳織里、久保田未夢、村上奈津実、鬼
+ 頭明里、林鼓子、指出毬亜、田中ちえ美、小泉萌香、
+ 内田秀、法元明菜、矢野妃菜喜）\n\n\nhttps://www.lovelive-an
+ ime.jp/nijigasaki/movie/Chapter3/greeting.php\n\nhttps://x.com/Nijigaku_mo
+ vie/status/2132831786480882142\n\nhttps://www.eventernote.com/events/50439
+ 8
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eventernote-504399@eventernote-ics
+DTSTAMP:20261216T032917Z
+DTSTART;TZID=Asia/Tokyo:20270207T141500
+DTEND;TZID=Asia/Tokyo:20270207T162500
+SUMMARY:映画『ラブライブ！虹ヶ咲学園スクールアイドル
+ 同好会 完結編 最終章』公開記念舞台挨拶 14:15の回
+LOCATION:丸の内ピカデリー1
+URL:https://www.eventernote.com/events/504399
+DESCRIPTION:开演 J14:15（B13:15）\n终演 J16:25（B15:25）\n出演：
+ \n・虹ヶ咲学園スクールアイドル同好会（大西亜玖璃、
+ 相良茉優、前田佳織里、久保田未夢、村上奈津実、鬼
+ 頭明里、林鼓子、指出毬亜、田中ちえ美、小泉萌香、
+ 内田秀、法元明菜、矢野妃菜喜）\n\n\nhttps://www.lovelive-an
+ ime.jp/nijigasaki/movie/Chapter3/greeting.php\n\nhttps://x.com/Nijigaku_mo
+ vie/status/2132831786480882142\n\nhttps://www.eventernote.com/events/50439
+ 9
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:eventernote-499987@eventernote-ics
-DTSTAMP:20261205T021029Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:渡瀬結月 Birthday Event 2027 こっち向いて、わたせ
+DTSTAMP:20261216T032917Z
+DTSTART;TZID=Asia/Tokyo:20270213T140000
+DTEND;TZID=Asia/Tokyo:20270213T153000
+SUMMARY:渡瀬結月 Birthday Event 2027 こっち向いて、わたせ 1
+ 部
 LOCATION:ハーモニースクエア3F ハーモニーホール
 URL:https://www.eventernote.com/events/499987
-DESCRIPTION:时间未定（eventernote 未收录）\n出演：\n・渡瀬
- 結月\n\n\nhttps://x.com/official_hibiki/status/2120487538087653887\n\nht
- tps://www.eventernote.com/events/499987
+DESCRIPTION:开场 J13:00（B12:00）\n开演 J14:00（B13:00）\n终演 J1
+ 5:30（B14:30）\n出演：\n・渡瀬結月、岡田夢以\n\n\nhttps://x
+ .com/official_hibiki/status/2120487538087653887\n\nhttps://www.eventernote
+ .com/events/499987
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -732,6 +774,22 @@ DESCRIPTION:开场 J15:00（B14:00）\n开演 J17:00（B16:00）\n终演 J2
  リア、仲村悠菜、清水理子、里菜、由良朱合\n\n\nhttps://
  www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_enc
  ore#top\n\nhttps://www.eventernote.com/events/500460
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eventernote-504362@eventernote-ics
+DTSTAMP:20261216T032917Z
+DTSTART;TZID=Asia/Tokyo:20270213T173000
+DTEND;TZID=Asia/Tokyo:20270213T185000
+SUMMARY:渡瀬結月 Birthday Event 2027 こっち向いて、わたせ 2
+ 部
+LOCATION:ハーモニースクエア3F ハーモニーホール
+URL:https://www.eventernote.com/events/504362
+DESCRIPTION:开场 J16:30（B15:30）\n开演 J17:30（B16:30）\n终演 J1
+ 8:50（B17:50）\n出演：\n・渡瀬結月\n\n\nhttps://hibikifan.com/co
+ ntents/1130056\n\nhttps://x.com/official_hibiki/status/2120487538087653887
+ \n\nhttps://www.eventernote.com/events/504362
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1380,6 +1438,44 @@ URL:https://www.eventernote.com/events/499644
 DESCRIPTION:时间未定（eventernote 未收录）\n出演：\n・学園
  アイドルマスター\n\n\nhttps://x.com/gkmas_official/status/21193828
  64085295199\n\nhttps://www.eventernote.com/events/499644
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eventernote-504334@eventernote-ics
+DTSTAMP:20261216T032917Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:ラブライブ！虹ヶ咲学園スクールアイドル同好会 
+ 9th Live! School Idol GPX ～虹の約束～ Day.1
+LOCATION:ベルーナドーム(西武ドーム)
+URL:https://www.eventernote.com/events/504334
+DESCRIPTION:时间未定（eventernote 未收录）\n出演：\n・虹ヶ
+ 咲学園スクールアイドル同好会（大西亜玖璃、相良茉
+ 優、前田佳織里、久保田未夢、村上奈津実、鬼頭明里
+ 、林鼓子、指出毬亜、田中ちえ美、小泉萌香、内田秀
+ 、法元明菜、矢野妃菜喜）\n\n\nhttps://www.lovelive-anime.jp/ni
+ jigasaki/live/live_detail.php?p=9thlive\n\nhttps://www.eventernote.com/eve
+ nts/504334
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eventernote-504335@eventernote-ics
+DTSTAMP:20261216T032917Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:ラブライブ！虹ヶ咲学園スクールアイドル同好会 
+ 9th Live! School Idol GPX ～虹の約束～ Day.2
+LOCATION:ベルーナドーム(西武ドーム)
+URL:https://www.eventernote.com/events/504335
+DESCRIPTION:时间未定（eventernote 未收录）\n出演：\n・虹ヶ
+ 咲学園スクールアイドル同好会（大西亜玖璃、相良茉
+ 優、前田佳織里、久保田未夢、村上奈津実、鬼頭明里
+ 、林鼓子、指出毬亜、田中ちえ美、小泉萌香、内田秀
+ 、法元明菜、矢野妃菜喜）\n\n\nhttps://www.lovelive-anime.jp/ni
+ jigasaki/live/live_detail.php?p=9thlive\n\nhttps://www.eventernote.com/eve
+ nts/504335
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
