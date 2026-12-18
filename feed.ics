@@ -414,7 +414,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500600@eventernote-ics
-DTSTAMP:20261217T232132Z
+DTSTAMP:20261218T144152Z
 DTSTART;TZID=Asia/Tokyo:20270114T130000
 DTEND;TZID=Asia/Tokyo:20270114T150000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月14日
@@ -422,41 +422,41 @@ LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500600
 DESCRIPTION:开演 J13:00（B12:00）\n终演 J15:00（B14:00）\n出演：
  \n・中川晃教、綾凰華、おばたのお兄さん、徳永ゆうき
- 、ゆあさみちる、磯野大、DION、LEI’OH、佐藤日向、鈴
- 木亜里紗、林鼓子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistag
- e/work/score2027/\n\nhttps://www.eventernote.com/events/500600
+ 、磯野大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓
+ 子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\n
+ https://www.eventernote.com/events/500600
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500602@eventernote-ics
-DTSTAMP:20261217T232132Z
+DTSTAMP:20261218T144152Z
 DTSTART;TZID=Asia/Tokyo:20270115T130000
 DTEND;TZID=Asia/Tokyo:20270115T150000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 13:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500602
 DESCRIPTION:开演 J13:00（B12:00）\n终演 J15:00（B14:00）\n出演：
- \n・中川晃教、拓也(風輪)、翔司(風輪)、森公美子、山
- 田健登、磯野大、DION、LEI’OH、佐藤日向、鈴木亜里紗
- 、林鼓子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistage/work/score
- 2027/\n\nhttps://www.eventernote.com/events/500602
+ \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
+ ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
+ siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
+ /events/500602
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500603@eventernote-ics
-DTSTAMP:20261217T232132Z
+DTSTAMP:20261218T144152Z
 DTSTART;TZID=Asia/Tokyo:20270115T180000
 DTEND;TZID=Asia/Tokyo:20270115T200000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 18:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500603
 DESCRIPTION:开演 J18:00（B17:00）\n终演 J20:00（B19:00）\n出演：
- \n・中川晃教、拓也(風輪)、翔司(風輪)、森公美子、山
- 田健登、磯野大、DION、LEI’OH、佐藤日向、鈴木亜里紗
- 、林鼓子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistage/work/score
- 2027/\n\nhttps://www.eventernote.com/events/500603
+ \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
+ ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
+ siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
+ /events/500603
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -591,7 +591,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499362@eventernote-ics
-DTSTAMP:20261217T232132Z
+DTSTAMP:20261218T144152Z
 DTSTART;TZID=Asia/Tokyo:20270130T130000
 DTEND;TZID=Asia/Tokyo:20270130T143000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 
@@ -599,15 +599,15 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499362
 DESCRIPTION:开场 J12:15（B11:15）\n开演 J13:00（B12:00）\n终演 J1
- 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
- 、山崎直宣、川村玲奈、清水大登、花まどか\n\n\nhttps://
- www.verstrum.com/\n\nhttps://www.eventernote.com/events/499362
+ 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、川村玲奈
+ 、波間まさし、清水大登、花まどか\n\n\nhttps://www.verstrum
+ .com/\n\nhttps://www.eventernote.com/events/499362
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499363@eventernote-ics
-DTSTAMP:20261217T232132Z
+DTSTAMP:20261218T144152Z
 DTSTART;TZID=Asia/Tokyo:20270130T170000
 DTEND;TZID=Asia/Tokyo:20270130T183000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 
@@ -615,9 +615,9 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499363
 DESCRIPTION:开场 J16:15（B15:15）\n开演 J17:00（B16:00）\n终演 J1
- 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
- 、山崎直宣、川村玲奈、清水大登、花まどか\n\n\nhttps://
- www.verstrum.com/\n\nhttps://www.eventernote.com/events/499363
+ 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、川村玲奈
+ 、波間まさし、清水大登、花まどか\n\n\nhttps://www.verstrum
+ .com/\n\nhttps://www.eventernote.com/events/499363
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -656,7 +656,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499364@eventernote-ics
-DTSTAMP:20261217T232132Z
+DTSTAMP:20261218T144152Z
 DTSTART;TZID=Asia/Tokyo:20270131T130000
 DTEND;TZID=Asia/Tokyo:20270131T143000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 
@@ -664,15 +664,15 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499364
 DESCRIPTION:开场 J12:15（B11:15）\n开演 J13:00（B12:00）\n终演 J1
- 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
- 、山崎直宣、川村玲奈、清水大登、花まどか\n\n\nhttps://
- www.verstrum.com/\n\nhttps://www.eventernote.com/events/499364
+ 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、川村玲奈
+ 、波間まさし、清水大登、花まどか\n\n\nhttps://www.verstrum
+ .com/\n\nhttps://www.eventernote.com/events/499364
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499365@eventernote-ics
-DTSTAMP:20261217T232132Z
+DTSTAMP:20261218T144152Z
 DTSTART;TZID=Asia/Tokyo:20270131T170000
 DTEND;TZID=Asia/Tokyo:20270131T183000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 
@@ -680,9 +680,9 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499365
 DESCRIPTION:开场 J16:15（B15:15）\n开演 J17:00（B16:00）\n终演 J1
- 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
- 、山崎直宣、川村玲奈、清水大登、花まどか\n\n\nhttps://
- www.verstrum.com/\n\nhttps://www.eventernote.com/events/499365
+ 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、川村玲奈
+ 、波間まさし、清水大登、花まどか\n\n\nhttps://www.verstrum
+ .com/\n\nhttps://www.eventernote.com/events/499365
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -727,6 +727,21 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:eventernote-504703@eventernote-ics
+DTSTAMP:20261218T144152Z
+DTSTART;TZID=Asia/Tokyo:20270213T123000
+DTEND;TZID=Asia/Tokyo:20270213T143000
+SUMMARY:薄井友里と川村玲奈がYATTEKURU【第1部】
+LOCATION:あるあるCity 7Fホール
+URL:https://www.eventernote.com/events/504703
+DESCRIPTION:开场 J12:00（B11:00）\n开演 J12:30（B11:30）\n终演 J1
+ 4:30（B13:30）\n出演：\n・薄井友里、川村玲奈\n\n\nhttps://a
+ ruarucity.com/event/?act=Detail&mode=View&e_id=00002483\n\nhttps://www.eve
+ nternote.com/events/504703
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:eventernote-499987@eventernote-ics
 DTSTAMP:20261216T032917Z
 DTSTART;TZID=Asia/Tokyo:20270213T140000
@@ -739,6 +754,21 @@ DESCRIPTION:开场 J13:00（B12:00）\n开演 J14:00（B13:00）\n终演 J1
  5:30（B14:30）\n出演：\n・渡瀬結月、岡田夢以\n\n\nhttps://x
  .com/official_hibiki/status/2120487538087653887\n\nhttps://www.eventernote
  .com/events/499987
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eventernote-504704@eventernote-ics
+DTSTAMP:20261218T144152Z
+DTSTART;TZID=Asia/Tokyo:20270213T163000
+DTEND;TZID=Asia/Tokyo:20270213T183000
+SUMMARY:薄井友里と川村玲奈がYATTEKURU【第2部】
+LOCATION:あるあるCity 7Fホール
+URL:https://www.eventernote.com/events/504704
+DESCRIPTION:开场 J16:00（B15:00）\n开演 J16:30（B15:30）\n终演 J1
+ 8:30（B17:30）\n出演：\n・薄井友里、川村玲奈\n\n\nhttps://a
+ ruarucity.com/event/?act=Detail&mode=View&e_id=00002483\n\nhttps://www.eve
+ nternote.com/events/504704
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1003,22 +1033,26 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-485113@eventernote-ics
-DTSTAMP:20261205T045937Z
+DTSTAMP:20261218T144152Z
 DTSTART;TZID=Asia/Tokyo:20270313T150000
 DTEND;TZID=Asia/Tokyo:20270313T200000
-SUMMARY:ANISAMA FUKUOKA 2027 Day1
+SUMMARY:ANISAMA FUKUOKA 2027 DAY1
 LOCATION:みずほPayPayドーム福岡(福岡ドーム)
 URL:https://www.eventernote.com/events/485113
 DESCRIPTION:开场 J13:30（B12:30）\n开演 J15:00（B14:00）\n终演 J2
  0:00（B19:00）\n出演：\n・MyGO!!!!!（羊宮妃那、立石凛、青
- 木陽菜、小日向美香、林鼓子）\n・i☆Ris、山北早紀、
- 芹澤優、茜屋日海夏、若井友希、久保田未夢、オーイ
- シマサヨシ(大石昌良)、JAM Project、影山ヒロノブ、遠藤
- 正明、きただにひろし、奥井雅美、福山芳樹、鈴木こ
- のみ、茅原実里、氷川きよし、May'n、ヤバイTシャツ屋
- さん、ReoNa\n\n\nhttps://anisama.tv/2027/fukuoka/\n\nhttps://x.com/anis
- ama/status/2076256868998221905\n\nhttps://www.eventernote.com/events/48511
- 3
+ 木陽菜、小日向美香、林鼓子）\n・夢限大みゅーたいぷ
+ （仲町あられ、宮永ののか、峰月律、藤都子、千石ユ
+ ノ）\n・i☆Ris、山北早紀、芹澤優、茜屋日海夏、若井
+ 友希、久保田未夢、オーイシマサヨシ(大石昌良)、JAM Pr
+ oject、影山ヒロノブ、遠藤正明、きただにひろし、奥井
+ 雅美、福山芳樹、鈴木このみ、茅原実里、氷川きよし
+ 、May'n、ヤバイTシャツ屋さん、ReoNa、AIKATSU☆STARS!、霧
+ 島若歌、上花楓裏、市倉有菜、遠藤瑠香、藤城リエ、
+ 未来みき、堀越せな、内田真礼、清水"カルロス"宥人、
+ 花形真喜、目黒郁也、井上薫、裕木レオン Reon(レオン 
+ ぬ)\n\n\nhttps://anisama.tv/2027/fukuoka/\n\nhttps://x.com/anisama/status
+ /2076256868998221905\n\nhttps://www.eventernote.com/events/485113
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1058,10 +1092,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-485114@eventernote-ics
-DTSTAMP:20261205T045937Z
+DTSTAMP:20261218T144152Z
 DTSTART;TZID=Asia/Tokyo:20270314T150000
 DTEND;TZID=Asia/Tokyo:20270314T200000
-SUMMARY:ANISAMA FUKUOKA 2027 Day2
+SUMMARY:ANISAMA FUKUOKA 2027 DAY2
 LOCATION:みずほPayPayドーム福岡(福岡ドーム)
 URL:https://www.eventernote.com/events/485114
 DESCRIPTION:开场 J13:30（B12:30）\n开演 J15:00（B14:00）\n终演 J2
@@ -1069,10 +1103,14 @@ DESCRIPTION:开场 J13:30（B12:30）\n开演 J15:00（B14:00）\n终演 J2
  月、岡田夢以、米澤茜、高尾奏音）\n・angela（atsuko(angel
  a)、KATSU(angela)）\n・TrySail（雨宮天、麻倉もも、夏川椎
  菜）\n・プリキュアシンガーズ（石井あみ(歌手)、熊田
- 茜音、増井優花、Machico、吉武千颯）\n・上坂すみれ、
- 奥井雅美、小倉唯、きただにひろし、BLUE ENCOUNT、FLOW\n\n
- \nhttps://anisama.tv/2027/fukuoka/\n\nhttps://x.com/anisama/status/2076256
- 868998221905\n\nhttps://www.eventernote.com/events/485114
+ 茜音、増井優花、Machico、吉武千颯）\n・Straylight（田中
+ 有紀、幸村恵理、北原沙弥香）\n・上坂すみれ、奥井雅
+ 美、小倉唯、きただにひろし、BLUE ENCOUNT、FLOW、ASH DA HER
+ O、スフィア、寿美菜子、高垣彩陽、戸松遥、豊崎愛生
+ 、森口博子、清水"カルロス"宥人、花形真喜、目黒郁也
+ 、井上薫、裕木レオン Reon(レオン ぬ)\n\n\nhttps://anisama.tv
+ /2027/fukuoka/\n\nhttps://x.com/anisama/status/2076256868998221905\n\nhttp
+ s://www.eventernote.com/events/485114
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
