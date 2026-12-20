@@ -19,52 +19,6 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eventernote-489222@eventernote-ics
-DTSTAMP:20261205T045937Z
-DTSTART;TZID=Asia/Tokyo:20261213T124500
-DTEND;TZID=Asia/Tokyo:20261213T141500
-SUMMARY:SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼
- の部(2026年12月13日)
-LOCATION:MIRAIEリアン コミュニティホール七間町
-URL:https://www.eventernote.com/events/489222
-DESCRIPTION:开场 J12:00（B11:00）\n开演 J12:45（B11:45）\n终演 J1
- 4:15（B13:15）\n出演：\n・川村玲奈、浅見香月\n\n\nhttps://2
- ndl.tstar.jp/\n\nhttps://x.com/2ndl_info/status/2088901448172286348\n\nhtt
- ps://www.eventernote.com/events/489222
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:eventernote-489223@eventernote-ics
-DTSTAMP:20261205T045937Z
-DTSTART;TZID=Asia/Tokyo:20261213T161500
-DTEND;TZID=Asia/Tokyo:20261213T174500
-SUMMARY:SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜
- の部(2026年12月13日)
-LOCATION:MIRAIEリアン コミュニティホール七間町
-URL:https://www.eventernote.com/events/489223
-DESCRIPTION:开场 J15:30（B14:30）\n开演 J16:15（B15:15）\n终演 J1
- 7:45（B16:45）\n出演：\n・川村玲奈、浅見香月\n\n\nhttps://2
- ndl.tstar.jp/\n\nhttps://x.com/2ndl_info/status/2088901448172286348\n\nhtt
- ps://www.eventernote.com/events/489223
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:eventernote-502178@eventernote-ics
-DTSTAMP:20261205T021029Z
-DTSTART;TZID=Asia/Tokyo:20261213T210000
-DTEND;TZID=Asia/Tokyo:20261213T220000
-SUMMARY:ぷるるんゆづきちゃん 第五回
-LOCATION:NATSLIVE CAFE表参道(旧cookpadLive cafe 表参道)
-URL:https://www.eventernote.com/events/502178
-DESCRIPTION:开场 J20:00（B19:00）\n开演 J21:00（B20:00）\n终演 J2
- 2:00（B21:00）\n出演：\n・渡瀬結月\n\n\nhttps://natslive.jp/epis
- odes/18290\n\nhttps://www.eventernote.com/events/502178
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:eventernote-488273@eventernote-ics
 DTSTAMP:20261205T021029Z
 DTSTART;TZID=Asia/Tokyo:20261216T190000
@@ -591,7 +545,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499362@eventernote-ics
-DTSTAMP:20261220T140525Z
+DTSTAMP:20261220T230446Z
 DTSTART;TZID=Asia/Tokyo:20270130T130000
 DTEND;TZID=Asia/Tokyo:20270130T143000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 
@@ -600,14 +554,14 @@ LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499362
 DESCRIPTION:开场 J12:15（B11:15）\n开演 J13:00（B12:00）\n终演 J1
  4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
- 、川村玲奈、清水大登、花まどか\n\n\nhttps://www.verstrum.co
- m/\n\nhttps://www.eventernote.com/events/499362
+ 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
+ ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499362
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499363@eventernote-ics
-DTSTAMP:20261220T140525Z
+DTSTAMP:20261220T230446Z
 DTSTART;TZID=Asia/Tokyo:20270130T170000
 DTEND;TZID=Asia/Tokyo:20270130T183000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 
@@ -616,8 +570,8 @@ LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499363
 DESCRIPTION:开场 J16:15（B15:15）\n开演 J17:00（B16:00）\n终演 J1
  8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
- 、川村玲奈、清水大登、花まどか\n\n\nhttps://www.verstrum.co
- m/\n\nhttps://www.eventernote.com/events/499363
+ 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
+ ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499363
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -656,7 +610,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499364@eventernote-ics
-DTSTAMP:20261220T140525Z
+DTSTAMP:20261220T230446Z
 DTSTART;TZID=Asia/Tokyo:20270131T130000
 DTEND;TZID=Asia/Tokyo:20270131T143000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 
@@ -665,14 +619,14 @@ LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499364
 DESCRIPTION:开场 J12:15（B11:15）\n开演 J13:00（B12:00）\n终演 J1
  4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
- 、川村玲奈、清水大登、花まどか\n\n\nhttps://www.verstrum.co
- m/\n\nhttps://www.eventernote.com/events/499364
+ 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
+ ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499364
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499365@eventernote-ics
-DTSTAMP:20261220T140525Z
+DTSTAMP:20261220T230446Z
 DTSTART;TZID=Asia/Tokyo:20270131T170000
 DTEND;TZID=Asia/Tokyo:20270131T183000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 
@@ -681,8 +635,8 @@ LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499365
 DESCRIPTION:开场 J16:15（B15:15）\n开演 J17:00（B16:00）\n终演 J1
  8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
- 、川村玲奈、清水大登、花まどか\n\n\nhttps://www.verstrum.co
- m/\n\nhttps://www.eventernote.com/events/499365
+ 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
+ ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499365
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
