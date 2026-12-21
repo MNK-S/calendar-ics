@@ -234,7 +234,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-486245@eventernote-ics
-DTSTAMP:20261207T212714Z
+DTSTAMP:20261221T173707Z
 DTSTART;TZID=Asia/Tokyo:20270108T130000
 DTEND;TZID=Asia/Tokyo:20270108T180000
 SUMMARY:ブシロード新春大発表会2027
@@ -247,10 +247,10 @@ DESCRIPTION:开场 J11:30（B10:30）\n开演 J13:00（B12:00）\n终演 J1
  、森嶋秀太、小山百代、岩田陽葵、小泉萌香、相羽あ
  いな、大友海、佐藤たかみち、真野拓実、川上将大、
  西葉瑞希、安藤千伽奈、河内美里、新田恵海、伊藤麻
- 希、古沢稀杏、梨杏、前田誠二、柳田淳一、西尾夕香\n
- \n\nhttps://bushiroad.com/2027newyear_launch_event\n\nhttps://bushiroad.co
- m/2027newyear_launch_event_part1\n\nhttps://www.eventernote.com/events/486
- 245
+ 希、古沢稀杏、梨杏、前田誠二、柳田淳一、西尾夕香
+ 、進藤あまね\n\n\nhttps://bushiroad.com/2027newyear_launch_event\n\n
+ https://bushiroad.com/2027newyear_launch_event_part1\n\nhttps://www.evente
+ rnote.com/events/486245
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -384,33 +384,33 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500602@eventernote-ics
-DTSTAMP:20261220T140525Z
+DTSTAMP:20261221T173707Z
 DTSTART;TZID=Asia/Tokyo:20270115T130000
 DTEND;TZID=Asia/Tokyo:20270115T150000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 13:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500602
 DESCRIPTION:开演 J13:00（B12:00）\n终演 J15:00（B14:00）\n出演：
- \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
- ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
- siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
- /events/500602
+ \n・中川晃教、拓也(風輪)、森公美子、山田健登、磯野
+ 大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nht
+ tps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www
+ .eventernote.com/events/500602
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500603@eventernote-ics
-DTSTAMP:20261220T140525Z
+DTSTAMP:20261221T173707Z
 DTSTART;TZID=Asia/Tokyo:20270115T180000
 DTEND;TZID=Asia/Tokyo:20270115T200000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 18:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500603
 DESCRIPTION:开演 J18:00（B17:00）\n终演 J20:00（B19:00）\n出演：
- \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
- ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
- siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
- /events/500603
+ \n・中川晃教、拓也(風輪)、森公美子、山田健登、磯野
+ 大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nht
+ tps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www
+ .eventernote.com/events/500603
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -545,7 +545,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499362@eventernote-ics
-DTSTAMP:20261220T230446Z
+DTSTAMP:20261221T173707Z
 DTSTART;TZID=Asia/Tokyo:20270130T130000
 DTEND;TZID=Asia/Tokyo:20270130T143000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 
@@ -553,15 +553,16 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499362
 DESCRIPTION:开场 J12:15（B11:15）\n开演 J13:00（B12:00）\n终演 J1
- 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
- 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
- ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499362
+ 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
+ 、山崎直宣、川村玲奈、波間まさし、清水大登、花ま
+ どか\n\n\nhttps://www.verstrum.com/\n\nhttps://www.eventernote.com/event
+ s/499362
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499363@eventernote-ics
-DTSTAMP:20261220T230446Z
+DTSTAMP:20261221T173707Z
 DTSTART;TZID=Asia/Tokyo:20270130T170000
 DTEND;TZID=Asia/Tokyo:20270130T183000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 
@@ -569,9 +570,10 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499363
 DESCRIPTION:开场 J16:15（B15:15）\n开演 J17:00（B16:00）\n终演 J1
- 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
- 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
- ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499363
+ 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
+ 、山崎直宣、川村玲奈、波間まさし、清水大登、花ま
+ どか\n\n\nhttps://www.verstrum.com/\n\nhttps://www.eventernote.com/event
+ s/499363
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -610,7 +612,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499364@eventernote-ics
-DTSTAMP:20261220T230446Z
+DTSTAMP:20261221T173707Z
 DTSTART;TZID=Asia/Tokyo:20270131T130000
 DTEND;TZID=Asia/Tokyo:20270131T143000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 
@@ -618,15 +620,16 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499364
 DESCRIPTION:开场 J12:15（B11:15）\n开演 J13:00（B12:00）\n终演 J1
- 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
- 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
- ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499364
+ 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
+ 、山崎直宣、川村玲奈、波間まさし、清水大登、花ま
+ どか\n\n\nhttps://www.verstrum.com/\n\nhttps://www.eventernote.com/event
+ s/499364
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499365@eventernote-ics
-DTSTAMP:20261220T230446Z
+DTSTAMP:20261221T173707Z
 DTSTART;TZID=Asia/Tokyo:20270131T170000
 DTEND;TZID=Asia/Tokyo:20270131T183000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 
@@ -634,9 +637,10 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499365
 DESCRIPTION:开场 J16:15（B15:15）\n开演 J17:00（B16:00）\n终演 J1
- 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
- 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
- ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499365
+ 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
+ 、山崎直宣、川村玲奈、波間まさし、清水大登、花ま
+ どか\n\n\nhttps://www.verstrum.com/\n\nhttps://www.eventernote.com/event
+ s/499365
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1368,15 +1372,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499643@eventernote-ics
-DTSTAMP:20261205T021029Z
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
-SUMMARY:学園アイドルマスター The 3rd Period DAY1
+DTSTAMP:20261221T173707Z
+DTSTART;TZID=Asia/Tokyo:20270612T170000
+DTEND;TZID=Asia/Tokyo:20270612T203000
+SUMMARY:学園アイドルマスター The 3rd Period BeComing\; DAY1
 LOCATION:Kアリーナ横浜
 URL:https://www.eventernote.com/events/499643
-DESCRIPTION:时间未定（eventernote 未收录）\n出演：\n・学園
- アイドルマスター\n\n\nhttps://x.com/gkmas_official/status/21193828
- 64085295199\n\nhttps://www.eventernote.com/events/499643
+DESCRIPTION:开场 J15:30（B14:30）\n开演 J17:00（B16:00）\n终演 J2
+ 0:30（B19:30）\n出演：\n・学園アイドルマスター（長月あ
+ おい、小鹿なお、飯田ヒカル、薄井友里、湊みや、川
+ 村玲奈、花岩香奈、伊藤舞音、七瀬つむぎ、松田彩音
+ 、春咲暖、陽高真白、天音ゆかり、浅見香月、安倍彩
+ 野夏）\n\n\nhttps://x.com/gkmas_official/status/2119382864085295199\n\n
+ https://www.eventernote.com/events/499643
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1417,15 +1425,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499644@eventernote-ics
-DTSTAMP:20261205T021029Z
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
-SUMMARY:学園アイドルマスター The 3rd Period DAY2
+DTSTAMP:20261221T173707Z
+DTSTART;TZID=Asia/Tokyo:20270613T170000
+DTEND;TZID=Asia/Tokyo:20270613T203000
+SUMMARY:学園アイドルマスター The 3rd Period BeComing\; DAY2
 LOCATION:Kアリーナ横浜
 URL:https://www.eventernote.com/events/499644
-DESCRIPTION:时间未定（eventernote 未收录）\n出演：\n・学園
- アイドルマスター\n\n\nhttps://x.com/gkmas_official/status/21193828
- 64085295199\n\nhttps://www.eventernote.com/events/499644
+DESCRIPTION:开场 J15:30（B14:30）\n开演 J17:00（B16:00）\n终演 J2
+ 0:30（B19:30）\n出演：\n・学園アイドルマスター（長月あ
+ おい、小鹿なお、飯田ヒカル、薄井友里、湊みや、川
+ 村玲奈、花岩香奈、伊藤舞音、七瀬つむぎ、松田彩音
+ 、春咲暖、陽高真白、天音ゆかり、浅見香月、安倍彩
+ 野夏）\n\n\nhttps://x.com/gkmas_official/status/2119382864085295199\n\n
+ https://www.eventernote.com/events/499644
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
