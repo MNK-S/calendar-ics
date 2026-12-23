@@ -19,23 +19,6 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eventernote-488273@eventernote-ics
-DTSTAMP:20261205T021029Z
-DTSTART;TZID=Asia/Tokyo:20261216T190000
-DTEND;TZID=Asia/Tokyo:20261216T210000
-SUMMARY:演劇集団 Z-Lion 2026年度公演 きっといい Koto ある ra
- vel 12月16日
-LOCATION:新宿シアターサンモール
-URL:https://www.eventernote.com/events/488273
-DESCRIPTION:开演 J19:00（B18:00）\n终演 J21:00（B20:00）\n出演：
- \n・松井健太、紡木吏佐、塚本凌生、小山百代、林鼓子
- 、永山たかし、皆口裕子、木村優良、真辺幸星、葉山
- 昴、金児憲史、宮本大誠\n\n\nhttps://kotoravel.com/\n\nhttps://w
- ww.eventernote.com/events/488273
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:eventernote-488275@eventernote-ics
 DTSTAMP:20261205T021029Z
 DTSTART;TZID=Asia/Tokyo:20261217T140000
@@ -385,33 +368,33 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500602@eventernote-ics
-DTSTAMP:20261223T001044Z
+DTSTAMP:20261223T153057Z
 DTSTART;TZID=Asia/Tokyo:20270115T130000
 DTEND;TZID=Asia/Tokyo:20270115T150000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 13:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500602
 DESCRIPTION:开演 J13:00（B12:00）\n终演 J15:00（B14:00）\n出演：
- \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
- ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
- siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
- /events/500602
+ \n・中川晃教、拓也(風輪)、翔司(風輪)、森公美子、山
+ 田健登、磯野大、DION、LEI’OH、佐藤日向、鈴木亜里紗
+ 、林鼓子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistage/work/score
+ 2027/\n\nhttps://www.eventernote.com/events/500602
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500603@eventernote-ics
-DTSTAMP:20261223T001044Z
+DTSTAMP:20261223T153057Z
 DTSTART;TZID=Asia/Tokyo:20270115T180000
 DTEND;TZID=Asia/Tokyo:20270115T200000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 18:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500603
 DESCRIPTION:开演 J18:00（B17:00）\n终演 J20:00（B19:00）\n出演：
- \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
- ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
- siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
- /events/500603
+ \n・中川晃教、拓也(風輪)、翔司(風輪)、森公美子、山
+ 田健登、磯野大、DION、LEI’OH、佐藤日向、鈴木亜里紗
+ 、林鼓子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistage/work/score
+ 2027/\n\nhttps://www.eventernote.com/events/500603
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
