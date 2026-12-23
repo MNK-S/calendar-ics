@@ -385,33 +385,33 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500602@eventernote-ics
-DTSTAMP:20261222T153513Z
+DTSTAMP:20261223T001044Z
 DTSTART;TZID=Asia/Tokyo:20270115T130000
 DTEND;TZID=Asia/Tokyo:20270115T150000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 13:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500602
 DESCRIPTION:开演 J13:00（B12:00）\n终演 J15:00（B14:00）\n出演：
- \n・中川晃教、拓也(風輪)、森公美子、山田健登、磯野
- 大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nht
- tps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www
- .eventernote.com/events/500602
+ \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
+ ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
+ siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
+ /events/500602
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500603@eventernote-ics
-DTSTAMP:20261222T153513Z
+DTSTAMP:20261223T001044Z
 DTSTART;TZID=Asia/Tokyo:20270115T180000
 DTEND;TZID=Asia/Tokyo:20270115T200000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 18:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500603
 DESCRIPTION:开演 J18:00（B17:00）\n终演 J20:00（B19:00）\n出演：
- \n・中川晃教、拓也(風輪)、森公美子、山田健登、磯野
- 大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nht
- tps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www
- .eventernote.com/events/500603
+ \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
+ ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
+ siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
+ /events/500603
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
