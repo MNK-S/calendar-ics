@@ -19,40 +19,6 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eventernote-488275@eventernote-ics
-DTSTAMP:20261205T021029Z
-DTSTART;TZID=Asia/Tokyo:20261217T140000
-DTEND;TZID=Asia/Tokyo:20261217T160000
-SUMMARY:演劇集団 Z-Lion 2026年度公演 きっといい Koto ある ra
- vel 12月17日 14:00
-LOCATION:新宿シアターサンモール
-URL:https://www.eventernote.com/events/488275
-DESCRIPTION:开演 J14:00（B13:00）\n终演 J16:00（B15:00）\n出演：
- \n・松井健太、紡木吏佐、塚本凌生、小山百代、林鼓子
- 、永山たかし、皆口裕子、木村優良、真辺幸星、葉山
- 昴、金児憲史、宮本大誠\n\n\nhttps://kotoravel.com/\n\nhttps://w
- ww.eventernote.com/events/488275
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:eventernote-488274@eventernote-ics
-DTSTAMP:20261205T021029Z
-DTSTART;TZID=Asia/Tokyo:20261217T190000
-DTEND;TZID=Asia/Tokyo:20261217T210000
-SUMMARY:演劇集団 Z-Lion 2026年度公演 きっといい Koto ある ra
- vel 12月17日 19:00
-LOCATION:新宿シアターサンモール
-URL:https://www.eventernote.com/events/488274
-DESCRIPTION:开演 J19:00（B18:00）\n终演 J21:00（B20:00）\n出演：
- \n・松井健太、紡木吏佐、塚本凌生、小山百代、林鼓子
- 、永山たかし、皆口裕子、木村優良、真辺幸星、葉山
- 昴、金児憲史、宮本大誠\n\n\nhttps://kotoravel.com/\n\nhttps://w
- ww.eventernote.com/events/488274
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:eventernote-488276@eventernote-ics
 DTSTAMP:20261205T021029Z
 DTSTART;TZID=Asia/Tokyo:20261218T190000
@@ -352,7 +318,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500600@eventernote-ics
-DTSTAMP:20261223T235710Z
+DTSTAMP:20261224T152718Z
 DTSTART;TZID=Asia/Tokyo:20270114T130000
 DTEND;TZID=Asia/Tokyo:20270114T150000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月14日
@@ -360,41 +326,41 @@ LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500600
 DESCRIPTION:开演 J13:00（B12:00）\n终演 J15:00（B14:00）\n出演：
  \n・中川晃教、綾凰華、おばたのお兄さん、徳永ゆうき
- 、磯野大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓
- 子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\n
- https://www.eventernote.com/events/500600
+ 、ゆあさみちる、磯野大、DION、LEI’OH、佐藤日向、鈴
+ 木亜里紗、林鼓子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistag
+ e/work/score2027/\n\nhttps://www.eventernote.com/events/500600
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500602@eventernote-ics
-DTSTAMP:20261223T235710Z
+DTSTAMP:20261224T152718Z
 DTSTART;TZID=Asia/Tokyo:20270115T130000
 DTEND;TZID=Asia/Tokyo:20270115T150000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 13:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500602
 DESCRIPTION:开演 J13:00（B12:00）\n终演 J15:00（B14:00）\n出演：
- \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
- ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
- siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
- /events/500602
+ \n・中川晃教、拓也(風輪)、森公美子、山田健登、磯野
+ 大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nht
+ tps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www
+ .eventernote.com/events/500602
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500603@eventernote-ics
-DTSTAMP:20261223T235710Z
+DTSTAMP:20261224T152718Z
 DTSTART;TZID=Asia/Tokyo:20270115T180000
 DTEND;TZID=Asia/Tokyo:20270115T200000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 18:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500603
 DESCRIPTION:开演 J18:00（B17:00）\n终演 J20:00（B19:00）\n出演：
- \n・中川晃教、森公美子、山田健登、磯野大、DION、LEI
- ’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nhttps://contentsbu
- siness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www.eventernote.com
- /events/500603
+ \n・中川晃教、拓也(風輪)、森公美子、山田健登、磯野
+ 大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nht
+ tps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www
+ .eventernote.com/events/500603
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1321,7 +1287,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-486242@eventernote-ics
-DTSTAMP:20261205T021029Z
+DTSTAMP:20261224T152718Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:ブシロード20周年記念ライブ DAY1
@@ -1349,21 +1315,23 @@ DESCRIPTION:时间未定（eventernote 未收录）\n出演：\n・ミル
  木陽菜、小日向美香、林鼓子）\n・いきづらい部！（綾
  咲穂音、遠藤璃菜、宮野芹、藤野こころ、坂野愛羽、
  瀬古梨愛、奥村優季、天沢朱音、小戸森穂花、涼ノ瀬
- 葵音）\n\n\nhttps://live.bushiroad-music.com/bushiroad_20thlive/\n\nhtt
- ps://www.eventernote.com/events/486242
+ 葵音）\n・from ARGONAVIS、伊藤昌弘、日向大輔、前田誠二
+ 、森嶋秀太、小笠原仁、真野拓実、宮内告典\n\n\nhttps://
+ live.bushiroad-music.com/bushiroad_20thlive/\n\nhttps://www.eventernote.co
+ m/events/486242
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499643@eventernote-ics
-DTSTAMP:20261221T173707Z
+DTSTAMP:20261224T152718Z
 DTSTART;TZID=Asia/Tokyo:20270612T170000
-DTEND;TZID=Asia/Tokyo:20270612T203000
+DTEND;TZID=Asia/Tokyo:20270612T200000
 SUMMARY:学園アイドルマスター The 3rd Period BeComing\; DAY1
 LOCATION:Kアリーナ横浜
 URL:https://www.eventernote.com/events/499643
 DESCRIPTION:开场 J15:30（B14:30）\n开演 J17:00（B16:00）\n终演 J2
- 0:30（B19:30）\n出演：\n・学園アイドルマスター（長月あ
+ 0:00（B19:00）\n出演：\n・学園アイドルマスター（長月あ
  おい、小鹿なお、飯田ヒカル、薄井友里、湊みや、川
  村玲奈、花岩香奈、伊藤舞音、七瀬つむぎ、松田彩音
  、春咲暖、陽高真白、天音ゆかり、浅見香月、安倍彩
@@ -1374,7 +1342,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-486243@eventernote-ics
-DTSTAMP:20261205T021029Z
+DTSTAMP:20261224T152718Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:ブシロード20周年記念ライブ DAY2
@@ -1402,8 +1370,10 @@ DESCRIPTION:时间未定（eventernote 未收录）\n出演：\n・ミル
  木陽菜、小日向美香、林鼓子）\n・いきづらい部！（綾
  咲穂音、遠藤璃菜、宮野芹、藤野こころ、坂野愛羽、
  瀬古梨愛、奥村優季、天沢朱音、小戸森穂花、涼ノ瀬
- 葵音）\n\n\nhttps://live.bushiroad-music.com/bushiroad_20thlive/\n\nhtt
- ps://www.eventernote.com/events/486243
+ 葵音）\n・from ARGONAVIS、伊藤昌弘、日向大輔、前田誠二
+ 、森嶋秀太、小笠原仁、真野拓実、宮内告典\n\n\nhttps://
+ live.bushiroad-music.com/bushiroad_20thlive/\n\nhttps://www.eventernote.co
+ m/events/486243
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
