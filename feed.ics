@@ -317,33 +317,33 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500602@eventernote-ics
-DTSTAMP:20261225T152921Z
+DTSTAMP:20261225T234214Z
 DTSTART;TZID=Asia/Tokyo:20270115T130000
 DTEND;TZID=Asia/Tokyo:20270115T150000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 13:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500602
 DESCRIPTION:开演 J13:00（B12:00）\n终演 J15:00（B14:00）\n出演：
- \n・中川晃教、拓也(風輪)、森公美子、山田健登、磯野
- 大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nht
- tps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www
- .eventernote.com/events/500602
+ \n・中川晃教、拓也(風輪)、翔司(風輪)、森公美子、山
+ 田健登、磯野大、DION、LEI’OH、佐藤日向、鈴木亜里紗
+ 、林鼓子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistage/work/score
+ 2027/\n\nhttps://www.eventernote.com/events/500602
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-500603@eventernote-ics
-DTSTAMP:20261225T152921Z
+DTSTAMP:20261225T234214Z
 DTSTART;TZID=Asia/Tokyo:20270115T180000
 DTEND;TZID=Asia/Tokyo:20270115T200000
 SUMMARY:SCORE!! 〜Musical friends〜 2027 1月15日 18:00
 LOCATION:日本青年館ホール
 URL:https://www.eventernote.com/events/500603
 DESCRIPTION:开演 J18:00（B17:00）\n终演 J20:00（B19:00）\n出演：
- \n・中川晃教、拓也(風輪)、森公美子、山田健登、磯野
- 大、DION、LEI’OH、佐藤日向、鈴木亜里紗、林鼓子\n\n\nht
- tps://contentsbusiness.aoi-pro.com/aoistage/work/score2027/\n\nhttps://www
- .eventernote.com/events/500603
+ \n・中川晃教、拓也(風輪)、翔司(風輪)、森公美子、山
+ 田健登、磯野大、DION、LEI’OH、佐藤日向、鈴木亜里紗
+ 、林鼓子\n\n\nhttps://contentsbusiness.aoi-pro.com/aoistage/work/score
+ 2027/\n\nhttps://www.eventernote.com/events/500603
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -478,7 +478,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499362@eventernote-ics
-DTSTAMP:20261225T152921Z
+DTSTAMP:20261225T234214Z
 DTSTART;TZID=Asia/Tokyo:20270130T130000
 DTEND;TZID=Asia/Tokyo:20270130T143000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 
@@ -486,16 +486,15 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499362
 DESCRIPTION:开场 J12:15（B11:15）\n开演 J13:00（B12:00）\n终演 J1
- 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
- 、山崎直宣、川村玲奈、波間まさし、清水大登、花ま
- どか\n\n\nhttps://www.verstrum.com/\n\nhttps://www.eventernote.com/event
- s/499362
+ 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
+ 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
+ ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499362
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499363@eventernote-ics
-DTSTAMP:20261225T152921Z
+DTSTAMP:20261225T234214Z
 DTSTART;TZID=Asia/Tokyo:20270130T170000
 DTEND;TZID=Asia/Tokyo:20270130T183000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 
@@ -503,10 +502,9 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499363
 DESCRIPTION:开场 J16:15（B15:15）\n开演 J17:00（B16:00）\n终演 J1
- 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
- 、山崎直宣、川村玲奈、波間まさし、清水大登、花ま
- どか\n\n\nhttps://www.verstrum.com/\n\nhttps://www.eventernote.com/event
- s/499363
+ 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
+ 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
+ ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499363
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -545,7 +543,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499364@eventernote-ics
-DTSTAMP:20261225T152921Z
+DTSTAMP:20261225T234214Z
 DTSTART;TZID=Asia/Tokyo:20270131T130000
 DTEND;TZID=Asia/Tokyo:20270131T143000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 
@@ -553,16 +551,31 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499364
 DESCRIPTION:开场 J12:15（B11:15）\n开演 J13:00（B12:00）\n终演 J1
- 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
- 、山崎直宣、川村玲奈、波間まさし、清水大登、花ま
- どか\n\n\nhttps://www.verstrum.com/\n\nhttps://www.eventernote.com/event
- s/499364
+ 4:30（B13:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
+ 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
+ ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499364
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eventernote-505998@eventernote-ics
+DTSTAMP:20261225T234214Z
+DTSTART:20270131T083000Z
+DTEND:20270131T093000Z
+SUMMARY:2027第15屆台北國際動漫節【バンドリ！アワーノー
+ ツ】Bushiroad EXPO 2027 スペシャルステージ
+LOCATION:TWTC Hall 1 台北世界貿易中心展覽一館(世貿一館)/台
+ 北世界貿易センター展示ホール1号館
+URL:https://www.eventernote.com/events/505998
+DESCRIPTION:开场 当地16:00\n开演 当地16:30\n终演 当地17:30\n出
+ 演：\n・渡瀬結月\n\n\nhttps://bushiroad.com/2027bushiroadexpo_taipe
+ i_special#0131\n\nhttps://www.eventernote.com/events/505998
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eventernote-499365@eventernote-ics
-DTSTAMP:20261225T152921Z
+DTSTAMP:20261225T234214Z
 DTSTART;TZID=Asia/Tokyo:20270131T170000
 DTEND;TZID=Asia/Tokyo:20270131T183000
 SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 
@@ -570,10 +583,9 @@ SUMMARY:朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日
 LOCATION:武蔵野芸能劇場 小劇場
 URL:https://www.eventernote.com/events/499365
 DESCRIPTION:开场 J16:15（B15:15）\n开演 J17:00（B16:00）\n终演 J1
- 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、柳澤美月
- 、山崎直宣、川村玲奈、波間まさし、清水大登、花ま
- どか\n\n\nhttps://www.verstrum.com/\n\nhttps://www.eventernote.com/event
- s/499365
+ 8:30（B17:30）\n出演：\n・堀金蒼平、村井雄治、山崎直宣
+ 、川村玲奈、波間まさし、清水大登、花まどか\n\n\nhttps
+ ://www.verstrum.com/\n\nhttps://www.eventernote.com/events/499365
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
