@@ -293,7 +293,7 @@
       }
     ],
     "name": "Roselia",
-    "updated_at": "2026-12-24T23:54:52Z"
+    "updated_at": "2026-12-25T15:29:21Z"
   },
   "30284": {
     "events": [
@@ -1069,7 +1069,6 @@
         "performers": [
           "中川晃教",
           "拓也(風輪)",
-          "翔司(風輪)",
           "森公美子",
           "山田健登",
           "磯野大",
@@ -1077,6 +1076,7 @@
           "LEI’OH",
           "佐藤日向",
           "鈴木亜里紗",
+          "林鼓子",
           "林鼓子"
         ],
         "place_id": "10870",
@@ -1093,7 +1093,6 @@
         "performers": [
           "中川晃教",
           "拓也(風輪)",
-          "翔司(風輪)",
           "森公美子",
           "山田健登",
           "磯野大",
@@ -1101,6 +1100,7 @@
           "LEI’OH",
           "佐藤日向",
           "鈴木亜里紗",
+          "林鼓子",
           "林鼓子"
         ],
         "place_id": "10870",
@@ -1491,35 +1491,10 @@
         "title": "演劇集団 Z-Lion 2026年度公演 きっといい Koto ある ravel 12月19日 13:00",
         "url": "https://www.eventernote.com/events/488277",
         "venue": "新宿シアターサンモール"
-      },
-      {
-        "day": "2026-12-18",
-        "end_time": "21:00",
-        "id": "488276",
-        "open_time": null,
-        "performers": [
-          "松井健太",
-          "紡木吏佐",
-          "塚本凌生",
-          "小山百代",
-          "林鼓子",
-          "永山たかし",
-          "皆口裕子",
-          "木村優良",
-          "真辺幸星",
-          "葉山昴",
-          "金児憲史",
-          "宮本大誠"
-        ],
-        "place_id": "1339",
-        "start_time": "19:00",
-        "title": "演劇集団 Z-Lion 2026年度公演 きっといい Koto ある ravel 12月18日",
-        "url": "https://www.eventernote.com/events/488276",
-        "venue": "新宿シアターサンモール"
       }
     ],
     "name": "林鼓子",
-    "updated_at": "2026-12-24T23:54:52Z"
+    "updated_at": "2026-12-25T15:29:21Z"
   },
   "39397": {
     "events": [
@@ -1752,7 +1727,7 @@
         ],
         "place_id": "19404",
         "start_time": "17:30",
-        "title": "RAISE A SUILEN LIVE TOUR 2027 愛知公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 愛知公演",
         "url": "https://www.eventernote.com/events/496262",
         "venue": "COMTEC PORTBASE(コムテックポートベイス)"
       },
@@ -1771,7 +1746,7 @@
         ],
         "place_id": "3889",
         "start_time": "18:00",
-        "title": "RAISE A SUILEN LIVE TOUR 2027 大阪公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 大阪公演",
         "url": "https://www.eventernote.com/events/496260",
         "venue": "Zepp Osaka Bayside"
       },
@@ -1790,7 +1765,7 @@
         ],
         "place_id": "10411",
         "start_time": "19:00",
-        "title": "RAISE A SUILEN LIVE TOUR 2027 東京公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 東京公演",
         "url": "https://www.eventernote.com/events/496259",
         "venue": "Zepp Haneda (TOKYO)"
       },
@@ -1809,7 +1784,7 @@
         ],
         "place_id": "13",
         "start_time": "17:00",
-        "title": "RAISE A SUILEN LIVE TOUR 2027 北海道公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 北海道公演",
         "url": "https://www.eventernote.com/events/496258",
         "venue": "Zepp Sapporo"
       },
@@ -1828,7 +1803,7 @@
         ],
         "place_id": "5753",
         "start_time": "18:00",
-        "title": "RAISE A SUILEN LIVE TOUR 2027 宮城公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 宮城公演",
         "url": "https://www.eventernote.com/events/496257",
         "venue": "仙台PIT"
       },
@@ -1887,7 +1862,7 @@
       }
     ],
     "name": "RAISE A SUILEN",
-    "updated_at": "2026-12-24T23:54:52Z"
+    "updated_at": "2026-12-25T15:29:21Z"
   },
   "55045": {
     "events": [
@@ -2228,7 +2203,7 @@
         ],
         "place_id": "19165",
         "start_time": "14:00",
-        "title": "渡瀬結月 Birthday Event 2027 こっち向いて、わたせ 1部",
+        "title": "HiBiKi StYle＋主催「渡瀬結月 Birthday Event 2027『こっち向いて、わたせ』メェ～いっぱい幸な夜会」1部",
         "url": "https://www.eventernote.com/events/499987",
         "venue": "ハーモニースクエア3F ハーモニーホール"
       },
@@ -2242,7 +2217,7 @@
         ],
         "place_id": "19165",
         "start_time": "17:30",
-        "title": "渡瀬結月 Birthday Event 2027 こっち向いて、わたせ 2部",
+        "title": "HiBiKi StYle＋主催「渡瀬結月 Birthday Event 2027『こっち向いて、わたせ』メェ～いっぱい幸な夜会」2部",
         "url": "https://www.eventernote.com/events/504362",
         "venue": "ハーモニースクエア3F ハーモニーホール"
       },
@@ -2331,7 +2306,7 @@
       }
     ],
     "name": "渡瀬結月",
-    "updated_at": "2026-12-24T23:54:52Z"
+    "updated_at": "2026-12-25T15:29:21Z"
   },
   "66346": {
     "events": [
@@ -2718,7 +2693,7 @@
       }
     ],
     "name": "MyGO!!!!!",
-    "updated_at": "2026-12-24T23:54:52Z"
+    "updated_at": "2026-12-25T15:29:21Z"
   },
   "70564": {
     "events": [
@@ -3102,7 +3077,7 @@
       }
     ],
     "name": "Ave Mujica",
-    "updated_at": "2026-12-24T23:54:52Z"
+    "updated_at": "2026-12-25T15:29:21Z"
   },
   "77694": {
     "events": [
@@ -3294,7 +3269,7 @@
       }
     ],
     "name": "学園アイドルマスター",
-    "updated_at": "2026-12-24T23:54:52Z"
+    "updated_at": "2026-12-25T15:29:21Z"
   },
   "77840": {
     "events": [
@@ -3518,11 +3493,11 @@
         "performers": [
           "堀金蒼平",
           "村井雄治",
+          "柳澤美月",
           "山崎直宣",
           "川村玲奈",
           "波間まさし",
           "清水大登",
-          "花まどか",
           "花まどか"
         ],
         "place_id": "11623",
@@ -3539,11 +3514,11 @@
         "performers": [
           "堀金蒼平",
           "村井雄治",
+          "柳澤美月",
           "山崎直宣",
           "川村玲奈",
           "波間まさし",
           "清水大登",
-          "花まどか",
           "花まどか"
         ],
         "place_id": "11623",
@@ -3560,11 +3535,11 @@
         "performers": [
           "堀金蒼平",
           "村井雄治",
+          "柳澤美月",
           "山崎直宣",
           "川村玲奈",
           "波間まさし",
           "清水大登",
-          "花まどか",
           "花まどか"
         ],
         "place_id": "11623",
@@ -3581,11 +3556,11 @@
         "performers": [
           "堀金蒼平",
           "村井雄治",
+          "柳澤美月",
           "山崎直宣",
           "川村玲奈",
           "波間まさし",
           "清水大登",
-          "花まどか",
           "花まどか"
         ],
         "place_id": "11623",
@@ -3632,6 +3607,6 @@
       }
     ],
     "name": "川村玲奈",
-    "updated_at": "2026-12-24T23:54:52Z"
+    "updated_at": "2026-12-25T15:29:21Z"
   }
 }
