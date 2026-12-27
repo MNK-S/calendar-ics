@@ -293,7 +293,7 @@
       }
     ],
     "name": "Roselia",
-    "updated_at": "2026-12-27T15:05:33Z"
+    "updated_at": "2026-12-27T23:30:15Z"
   },
   "30284": {
     "events": [
@@ -1068,7 +1068,6 @@
         "open_time": null,
         "performers": [
           "中川晃教",
-          "拓也(風輪)",
           "翔司(風輪)",
           "森公美子",
           "山田健登",
@@ -1077,6 +1076,7 @@
           "LEI’OH",
           "佐藤日向",
           "鈴木亜里紗",
+          "林鼓子",
           "林鼓子"
         ],
         "place_id": "10870",
@@ -1092,7 +1092,6 @@
         "open_time": null,
         "performers": [
           "中川晃教",
-          "拓也(風輪)",
           "翔司(風輪)",
           "森公美子",
           "山田健登",
@@ -1101,6 +1100,7 @@
           "LEI’OH",
           "佐藤日向",
           "鈴木亜里紗",
+          "林鼓子",
           "林鼓子"
         ],
         "place_id": "10870",
@@ -1406,7 +1406,7 @@
       }
     ],
     "name": "林鼓子",
-    "updated_at": "2026-12-27T15:05:33Z"
+    "updated_at": "2026-12-27T23:30:15Z"
   },
   "39397": {
     "events": [
@@ -1639,7 +1639,7 @@
         ],
         "place_id": "19404",
         "start_time": "17:30",
-        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 愛知公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」愛知公演",
         "url": "https://www.eventernote.com/events/496262",
         "venue": "COMTEC PORTBASE(コムテックポートベイス)"
       },
@@ -1658,7 +1658,7 @@
         ],
         "place_id": "3889",
         "start_time": "18:00",
-        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 大阪公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」大阪公演",
         "url": "https://www.eventernote.com/events/496260",
         "venue": "Zepp Osaka Bayside"
       },
@@ -1677,7 +1677,7 @@
         ],
         "place_id": "10411",
         "start_time": "19:00",
-        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 東京公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」東京公演",
         "url": "https://www.eventernote.com/events/496259",
         "venue": "Zepp Haneda (TOKYO)"
       },
@@ -1696,7 +1696,7 @@
         ],
         "place_id": "13",
         "start_time": "17:00",
-        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 北海道公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」北海道公演",
         "url": "https://www.eventernote.com/events/496258",
         "venue": "Zepp Sapporo"
       },
@@ -1715,7 +1715,7 @@
         ],
         "place_id": "5753",
         "start_time": "18:00",
-        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」 宮城公演",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」宮城公演",
         "url": "https://www.eventernote.com/events/496257",
         "venue": "仙台PIT"
       },
@@ -1774,7 +1774,7 @@
       }
     ],
     "name": "RAISE A SUILEN",
-    "updated_at": "2026-12-27T15:05:33Z"
+    "updated_at": "2026-12-27T23:30:15Z"
   },
   "55045": {
     "events": [
@@ -2243,7 +2243,7 @@
       }
     ],
     "name": "渡瀬結月",
-    "updated_at": "2026-12-27T15:05:33Z"
+    "updated_at": "2026-12-27T23:30:15Z"
   },
   "66346": {
     "events": [
@@ -2642,7 +2642,7 @@
       }
     ],
     "name": "MyGO!!!!!",
-    "updated_at": "2026-12-27T15:05:33Z"
+    "updated_at": "2026-12-27T23:30:15Z"
   },
   "70564": {
     "events": [
@@ -3038,7 +3038,7 @@
       }
     ],
     "name": "Ave Mujica",
-    "updated_at": "2026-12-27T15:05:33Z"
+    "updated_at": "2026-12-27T23:30:15Z"
   },
   "77694": {
     "events": [
@@ -3230,7 +3230,7 @@
       }
     ],
     "name": "学園アイドルマスター",
-    "updated_at": "2026-12-27T15:05:33Z"
+    "updated_at": "2026-12-27T23:30:15Z"
   },
   "77840": {
     "events": [
@@ -3602,6 +3602,6 @@
       }
     ],
     "name": "川村玲奈",
-    "updated_at": "2026-12-27T15:05:33Z"
+    "updated_at": "2026-12-27T23:30:15Z"
   }
 }
